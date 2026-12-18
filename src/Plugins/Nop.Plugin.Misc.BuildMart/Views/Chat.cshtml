@@ -1,0 +1,202 @@
+@model Nop.Plugin.Misc.BuildMart.Models.ChatWidgetModel
+@{
+    var ar = Model.Rtl;
+}
+<div id="bm-chat" class="bm-chat" dir="@(ar ? "rtl" : "ltr")" lang="@(ar ? "ar" : "en")" data-url="@Model.Url">
+    <button type="button" class="bm-chat__fab" id="bm-fab" aria-label="@(ar ? "افتح المساعد الذكي" : "Open the AI assistant")" aria-expanded="false">
+        <svg viewBox="0 0 52 52" width="30" height="30" aria-hidden="true"><polygon points="26,2 49,14 49,38 26,50 3,38 3,14" fill="#ffc21a"/><path d="M15 31a11 11 0 0 1 22 0v2H15z" fill="#1b1e22"/><rect x="12" y="32" width="28" height="5" rx="2.5" fill="#1b1e22"/><rect x="24" y="17" width="4" height="9" fill="#ff6a13"/></svg>
+        <span class="bm-chat__fab-text">@(ar ? "اسأل BuildBot" : "Ask BuildBot")</span>
+    </button>
+
+    <section class="bm-chat__panel" id="bm-panel" role="dialog" aria-label="@Model.Name" hidden>
+        <header class="bm-chat__head">
+            <span class="bm-chat__avatar" aria-hidden="true">
+                <svg viewBox="0 0 52 52" width="30" height="30"><polygon points="26,2 49,14 49,38 26,50 3,38 3,14" fill="#ffc21a"/><path d="M15 31a11 11 0 0 1 22 0v2H15z" fill="#1b1e22"/><rect x="12" y="32" width="28" height="5" rx="2.5" fill="#1b1e22"/><rect x="24" y="17" width="4" height="9" fill="#ff6a13"/></svg>
+            </span>
+            <span class="bm-chat__title"><strong>@Model.Name</strong><small>@(ar ? "مساعد التسوق الذكي – اسألني عن منتجاتنا" : "AI shopping assistant – ask about our products")</small></span>
+            <button type="button" class="bm-chat__icon" id="bm-reset" title="@(ar ? "محادثة جديدة" : "New chat")" aria-label="@(ar ? "محادثة جديدة" : "New chat")">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+            </button>
+            <button type="button" class="bm-chat__icon" id="bm-close" title="@(ar ? "إغلاق" : "Close")" aria-label="@(ar ? "إغلاق" : "Close")">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+        </header>
+        <div class="bm-chat__stripe" aria-hidden="true"></div>
+        <div class="bm-chat__log" id="bm-log" aria-live="polite"></div>
+        <div class="bm-chat__chips" id="bm-chips"></div>
+        <form class="bm-chat__form" id="bm-form" autocomplete="off">
+            <input type="text" id="bm-input" maxlength="500" placeholder="@(ar ? "اكتب سؤالك عن المنتجات..." : "Ask about a product, price or stock...")" aria-label="@(ar ? "رسالتك" : "Your message")" />
+            <button type="submit" id="bm-send" aria-label="@(ar ? "إرسال" : "Send")">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="@(ar ? "transform:scaleX(-1)" : "")"><path d="M3 20.5v-6l9-2.5-9-2.5v-6L22 12z"/></svg>
+            </button>
+        </form>
+        <div class="bm-chat__foot">@(ar ? "مدعوم بنموذج ذكاء اصطناعي محلي – قد يخطئ أحيانًا، تحقق من صفحة المنتج." : "Powered by a local AI model – it can make mistakes, check the product page.")</div>
+    </section>
+</div>
+
+<style>
+.bm-chat{--bm-ink:#1b1e22;--bm-ink2:#2b2f35;--bm-or:#d9480f;--bm-ye:#ffc21a;--bm-bg:#eef0f3;position:fixed;inset-block-end:20px;inset-inline-end:20px;z-index:2147483000;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,Arial,sans-serif;font-size:15px;line-height:1.5;color:#15181c}
+.bm-chat *,.bm-chat *::before,.bm-chat *::after{box-sizing:border-box}
+.bm-chat [hidden]{display:none!important}
+.bm-chat__fab{display:flex;align-items:center;gap:10px;padding:10px 20px 10px 14px;border:0;border-radius:999px;background:var(--bm-ink);color:#fff;font:700 15px/1 inherit;cursor:pointer;box-shadow:0 10px 28px rgba(15,18,22,.38),inset 0 0 0 2px var(--bm-ye);transition:transform .15s,box-shadow .15s}
+.bm-chat__fab:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(15,18,22,.45),inset 0 0 0 2px var(--bm-or)}
+.bm-chat[dir=rtl] .bm-chat__fab{padding:10px 14px 10px 20px}
+.bm-chat__panel{position:absolute;inset-block-end:0;inset-inline-end:0;width:min(400px,calc(100vw - 24px));height:min(640px,calc(100vh - 40px));display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(15,18,22,.45),0 0 0 1px rgba(15,18,22,.12)}
+.bm-chat__head{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 14px;background:var(--bm-ink);color:#fff}
+.bm-chat[dir=rtl] .bm-chat__head{padding:12px 14px 12px 12px}
+.bm-chat__avatar{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--bm-ink2);flex:none}
+.bm-chat__title{display:flex;flex-direction:column;flex:1;min-width:0}
+.bm-chat__title strong{font-size:16px;letter-spacing:.02em}
+.bm-chat__title small{color:#b4bbc4;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bm-chat__icon{display:grid;place-items:center;width:34px;height:34px;border:0;border-radius:8px;background:transparent;color:#d6dbe2;cursor:pointer}
+.bm-chat__icon:hover{background:var(--bm-ink2);color:#fff}
+.bm-chat__stripe{height:6px;background:repeating-linear-gradient(135deg,var(--bm-ye) 0 12px,var(--bm-ink) 12px 24px)}
+.bm-chat__log{flex:1;overflow-y:auto;padding:14px;background:var(--bm-bg);display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.bm-msg{max-width:88%;padding:9px 12px;border-radius:12px;word-wrap:break-word;overflow-wrap:anywhere;white-space:normal}
+.bm-msg p{margin:0 0 6px}.bm-msg p:last-child{margin:0}
+.bm-msg ul{margin:4px 0;padding-inline-start:20px}.bm-msg li{margin:2px 0}
+.bm-msg--bot{align-self:flex-start;background:#fff;border:1px solid #d5dae0;border-inline-start:4px solid var(--bm-ye);border-start-start-radius:3px;box-shadow:0 1px 2px rgba(15,18,22,.06)}
+.bm-msg--user{align-self:flex-end;background:var(--bm-or);color:#fff;border-end-end-radius:3px}
+.bm-msg--err{background:#fbe9e8;border-color:#c8211b;color:#7a1511}
+.bm-dots{display:inline-flex;gap:4px;padding:4px 2px}
+.bm-dots i{width:7px;height:7px;border-radius:50%;background:#9aa3ad;animation:bmb 1s infinite}
+.bm-dots i:nth-child(2){animation-delay:.15s}.bm-dots i:nth-child(3){animation-delay:.3s}
+@@keyframes bmb{0%,80%,100%{transform:translateY(0);opacity:.5}40%{transform:translateY(-5px);opacity:1}}
+.bm-cards{align-self:flex-start;display:flex;flex-direction:column;gap:6px;width:88%}
+.bm-card{display:flex;align-items:center;gap:10px;padding:6px 10px 6px 6px;background:#fff;border:1px solid #d5dae0;border-radius:10px;text-decoration:none!important;color:inherit!important;transition:border-color .15s,box-shadow .15s}
+.bm-chat[dir=rtl] .bm-card{padding:6px 6px 6px 10px}
+.bm-card:hover{border-color:var(--bm-or);box-shadow:0 4px 12px rgba(15,18,22,.12)}
+.bm-card img{width:52px;height:52px;border-radius:8px;object-fit:cover;background:#eef0f3;flex:none}
+.bm-card span{display:flex;flex-direction:column;min-width:0}
+.bm-card b{font-size:13.5px;line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.bm-card em{font-style:normal;font-weight:800;color:var(--bm-or)}
+.bm-card s{color:#6b7480;font-weight:400;margin-inline-start:6px;font-size:12px}
+.bm-chat__chips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px 0;background:var(--bm-bg)}
+.bm-chip{padding:6px 11px;border:1px solid #b9c0c9;border-radius:999px;background:#fff;color:var(--bm-ink);font:600 12.5px/1.2 inherit;cursor:pointer}
+.bm-chip:hover{border-color:var(--bm-or);color:var(--bm-or)}
+.bm-chat__form{display:flex;gap:8px;padding:10px 12px;background:var(--bm-bg)}
+.bm-chat__form input{flex:1;min-width:0;padding:11px 14px;border:1px solid #b9c0c9;border-radius:999px;font:inherit;background:#fff;color:#15181c;outline:none}
+.bm-chat__form input:focus{border-color:var(--bm-or);box-shadow:0 0 0 3px rgba(217,72,15,.18)}
+.bm-chat__form button{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:var(--bm-or);color:#fff;cursor:pointer;flex:none}
+.bm-chat__form button:hover{background:#b83a08}
+.bm-chat__form button:disabled{background:#9aa3ad;cursor:wait}
+.bm-chat__foot{padding:6px 12px 9px;text-align:center;font-size:11px;color:#6b7480;background:var(--bm-bg)}
+@@media (max-width:520px){.bm-chat{inset-block-end:12px;inset-inline-end:12px}.bm-chat__fab-text{display:none}.bm-chat__fab{padding:12px}.bm-chat__panel{position:fixed;inset:8px;width:auto;height:auto}}
+</style>
+
+<script>
+(function () {
+  var root = document.getElementById('bm-chat');
+  if (!root || root.dataset.ready) return;
+  root.dataset.ready = '1';
+  var ar = root.getAttribute('dir') === 'rtl';
+  var url = root.dataset.url;
+  var $ = function (id) { return document.getElementById(id); };
+  var panel = $('bm-panel'), fab = $('bm-fab'), log = $('bm-log'), form = $('bm-form'), input = $('bm-input'), send = $('bm-send'), chips = $('bm-chips');
+  var KEY = 'bm_chat_v1', history = [], busy = false;
+
+  var T = ar ? {
+    hello: 'أهلًا بك في BuildMart! أنا BuildBot مساعدك الذكي. اسألني عن أي منتج: الأسعار، المواصفات، التوفر، أو ماذا تحتاج لمشروعك.',
+    chips: ['شو الأقسام اللي عندكم؟', 'رشّح لي دريل للخرسانة', 'ما هي معدات الحماية للدهان؟', 'هل يوجد كوبونات خصم؟']
+  } : {
+    hello: "Welcome to BuildMart! I'm BuildBot, your AI shopping assistant. Ask me about any product: prices, specs, stock, or what you need for your project.",
+    chips: ['What categories do you sell?', 'Recommend a drill for concrete', 'What safety gear do I need for painting?', 'Are there any discount codes?']
+  };
+
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function md(text) {
+    var lines = esc(text).split(/\n/), html = '', list = false;
+    lines.forEach(function (l) {
+      var m = l.match(/^\s*(?:[-*•]|\d+[.)])\s+(.*)$/);
+      if (m) { if (!list) { html += '<ul>'; list = true; } html += '<li>' + m[1] + '</li>'; }
+      else { if (list) { html += '</ul>'; list = false; } if (l.trim()) html += '<p>' + l + '</p>'; }
+    });
+    if (list) html += '</ul>';
+    return html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  }
+  function save() { try { sessionStorage.setItem(KEY, JSON.stringify(history.slice(-20))); } catch (e) {} }
+  function scroll() { log.scrollTop = log.scrollHeight; }
+  function add(role, text) {
+    var d = document.createElement('div');
+    d.className = 'bm-msg bm-msg--' + (role === 'user' ? 'user' : 'bot');
+    d.dir = 'auto';
+    d.innerHTML = role === 'user' ? '<p>' + esc(text) + '</p>' : md(text);
+    log.appendChild(d); scroll(); return d;
+  }
+  function cards(list) {
+    if (!list || !list.length) return;
+    var wrap = document.createElement('div'); wrap.className = 'bm-cards';
+    list.forEach(function (c) {
+      var a = document.createElement('a'); a.className = 'bm-card'; a.href = c.url;
+      a.innerHTML = (c.image ? '<img alt="" src="' + esc(c.image) + '">' : '') +
+        '<span><b>' + esc(c.name) + '</b><em>' + esc(c.price) + (c.oldPrice ? '<s>' + esc(c.oldPrice) + '</s>' : '') + '</em></span>';
+      wrap.appendChild(a);
+    });
+    log.appendChild(wrap); scroll();
+  }
+  function showChips(on) {
+    chips.innerHTML = '';
+    if (!on) return;
+    T.chips.forEach(function (c) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'bm-chip'; b.textContent = c;
+      b.onclick = function () { ask(c); }; chips.appendChild(b);
+    });
+  }
+  function reset() {
+    history = []; save(); log.innerHTML = ''; add('bot', T.hello); showChips(true);
+  }
+  function restore() {
+    try { history = JSON.parse(sessionStorage.getItem(KEY) || '[]'); } catch (e) { history = []; }
+    log.innerHTML = '';
+    add('bot', T.hello);
+    history.forEach(function (h) { add(h.role, h.content); });
+    showChips(history.length === 0);
+  }
+
+  async function ask(text) {
+    text = (text || '').trim();
+    if (!text || busy) return;
+    busy = true; send.disabled = true; input.value = ''; showChips(false);
+    add('user', text);
+    var bubble = add('bot', ''); bubble.innerHTML = '<span class="bm-dots"><i></i><i></i><i></i></span>';
+    var answer = '', failed = false;
+    try {
+      var res = await fetch(url, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: text, history: history.slice(-8) })
+      });
+      var reader = res.body.getReader(), dec = new TextDecoder(), buf = '';
+      while (true) {
+        var r = await reader.read(); if (r.done) break;
+        buf += dec.decode(r.value, { stream: true });
+        var parts = buf.split('\n'); buf = parts.pop();
+        parts.forEach(function (line) {
+          if (!line.trim()) return;
+          var o; try { o = JSON.parse(line); } catch (e) { return; }
+          if (o.d) { answer += o.d; bubble.innerHTML = md(answer); scroll(); }
+          if (o.error) { failed = true; bubble.className += ' bm-msg--err'; bubble.innerHTML = md(o.error); }
+          if (o.cards) cards(o.cards);
+        });
+      }
+    } catch (e) {
+      failed = true; bubble.className += ' bm-msg--err';
+      bubble.innerHTML = md(ar ? 'حدث خطأ في الاتصال، حاول مجددًا.' : 'Connection error, please try again.');
+    }
+    if (!failed && answer) { history.push({ role: 'user', content: text }, { role: 'assistant', content: answer }); save(); }
+    else if (!failed && !answer) { bubble.innerHTML = md(ar ? 'لم أتمكن من توليد إجابة، أعد صياغة سؤالك.' : "I couldn't generate an answer, please rephrase your question."); }
+    busy = false; send.disabled = false; input.focus();
+  }
+
+  function open(v) {
+    panel.hidden = !v; fab.hidden = v; fab.setAttribute('aria-expanded', String(v));
+    try { sessionStorage.setItem('bm_chat_open', v ? '1' : '0'); } catch (e) {}
+    if (v) { scroll(); setTimeout(function () { input.focus(); }, 50); }
+  }
+  fab.onclick = function () { open(true); };
+  $('bm-close').onclick = function () { open(false); };
+  $('bm-reset').onclick = reset;
+  form.onsubmit = function (e) { e.preventDefault(); ask(input.value); };
+  restore();
+  try { if (sessionStorage.getItem('bm_chat_open') === '1') open(true); } catch (e) {}
+})();
+</script>

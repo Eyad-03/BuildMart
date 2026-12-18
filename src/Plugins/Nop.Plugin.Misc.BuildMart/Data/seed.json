@@ -1,0 +1,2312 @@
+{
+ "categories": [
+  {
+   "key": "building-materials",
+   "order": 1,
+   "image": "images/cat-building-materials.png",
+   "banner": "images/banner-building-materials.png",
+   "en": {
+    "name": "Building Materials",
+    "desc": "<p>Everything you need to build from the foundation up: cement, sand, bricks, blocks, reinforcement steel, tiles, insulation and plumbing pipes.</p>"
+   },
+   "ar": {
+    "name": "مواد البناء",
+    "desc": "<p>كل ما تحتاجه للبناء من الأساس حتى التشطيب: إسمنت ورمل وطوب وبلوك وحديد تسليح وبلاط وعوازل وأنابيب.</p>"
+   }
+  },
+  {
+   "key": "protective-clothing",
+   "order": 2,
+   "image": "images/cat-protective-clothing.png",
+   "banner": "images/banner-protective-clothing.png",
+   "en": {
+    "name": "Protective Clothing",
+    "desc": "<p>Certified safety gear for every site: helmets, hi-vis vests, safety boots, gloves, eye, ear and respiratory protection.</p>"
+   },
+   "ar": {
+    "name": "ملابس الحماية",
+    "desc": "<p>معدات سلامة معتمدة لكل موقع عمل: خوذ وسترات عاكسة وأحذية أمان وقفازات وحماية للعين والأذن والتنفس.</p>"
+   }
+  },
+  {
+   "key": "construction-equipment",
+   "order": 3,
+   "image": "images/cat-construction-equipment.png",
+   "banner": "images/banner-construction-equipment.png",
+   "en": {
+    "name": "Construction Equipment",
+    "desc": "<p>Power tools, hand tools and site machinery: drills, grinders, saws, mixers, ladders, scaffolding and measuring instruments.</p>"
+   },
+   "ar": {
+    "name": "معدات البناء",
+    "desc": "<p>أدوات كهربائية ويدوية وآلات موقع: دريلات وصواريخ جلخ ومناشير وخلاطات وسلالم وسقالات وأجهزة قياس.</p>"
+   }
+  },
+  {
+   "key": "paints-finishing",
+   "order": 4,
+   "image": "images/cat-paints-finishing.png",
+   "banner": "images/banner-paints-finishing.png",
+   "en": {
+    "name": "Paints & Finishing",
+    "desc": "<p>Interior and exterior paints, primers, varnishes and every painting accessory for a flawless finish.</p>"
+   },
+   "ar": {
+    "name": "الدهانات والتشطيبات",
+    "desc": "<p>دهانات داخلية وخارجية وبرايمر وورنيش وجميع مستلزمات الدهان للحصول على تشطيب مثالي.</p>"
+   }
+  }
+ ],
+ "products": [
+  {
+   "category": 0,
+   "sku": "BM-101",
+   "image": "images/bm-101.png",
+   "price": 6.5,
+   "oldPrice": 0,
+   "weight": 50,
+   "stock": 900,
+   "showOnHomepage": true,
+   "markAsNew": true,
+   "order": 0,
+   "tags": [
+    "cement",
+    "concrete"
+   ],
+   "keywords": "اسمنت إسمنت أسمنت",
+   "en": {
+    "name": "Portland Cement 50 kg",
+    "short": "General-purpose Portland cement CEM I 42.5N for concrete, mortar and plaster.",
+    "full": "<p>General-purpose Portland cement CEM I 42.5N for concrete, mortar and plaster.</p><h3>Key features</h3><ul><li>Strength class 42.5N</li><li>Fast, even setting</li><li>Moisture-proof 50 kg bag</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Strength class 42.5N",
+     "Fast, even setting",
+     "Moisture-proof 50 kg bag"
+    ]
+   },
+   "ar": {
+    "name": "إسمنت بورتلاندي 50 كغ",
+    "short": "إسمنت بورتلاندي متعدد الاستخدامات CEM I 42.5N للخرسانة والمونة واللياسة.",
+    "full": "<p>إسمنت بورتلاندي متعدد الاستخدامات CEM I 42.5N للخرسانة والمونة واللياسة.</p><h3>أهم المزايا</h3><ul><li>فئة مقاومة 42.5N</li><li>تصلّب سريع ومتجانس</li><li>كيس 50 كغ مقاوم للرطوبة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "فئة مقاومة 42.5N",
+     "تصلّب سريع ومتجانس",
+     "كيس 50 كغ مقاوم للرطوبة"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-102",
+   "image": "images/bm-102.png",
+   "price": 9.9,
+   "oldPrice": 0,
+   "weight": 25,
+   "stock": 420,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 1,
+   "tags": [
+    "cement",
+    "white",
+    "grout"
+   ],
+   "keywords": "اسمنت ابيض",
+   "en": {
+    "name": "White Cement 25 kg",
+    "short": "Premium white cement for decorative plaster, tile grout and architectural concrete.",
+    "full": "<p>Premium white cement for decorative plaster, tile grout and architectural concrete.</p><h3>Key features</h3><ul><li>Bright, uniform colour</li><li>Ideal for grout and finishes</li><li>25 kg bag</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Bright, uniform colour",
+     "Ideal for grout and finishes",
+     "25 kg bag"
+    ]
+   },
+   "ar": {
+    "name": "إسمنت أبيض 25 كغ",
+    "short": "إسمنت أبيض عالي الجودة لللياسة الزخرفية وفواصل البلاط والخرسانة المعمارية.",
+    "full": "<p>إسمنت أبيض عالي الجودة لللياسة الزخرفية وفواصل البلاط والخرسانة المعمارية.</p><h3>أهم المزايا</h3><ul><li>لون ناصع وموحد</li><li>مثالي للفواصل والتشطيبات</li><li>كيس 25 كغ</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "لون ناصع وموحد",
+     "مثالي للفواصل والتشطيبات",
+     "كيس 25 كغ"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-103",
+   "image": "images/bm-103.png",
+   "price": 28,
+   "oldPrice": 0,
+   "weight": 1000,
+   "stock": 160,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 2,
+   "tags": [
+    "sand",
+    "bulk"
+   ],
+   "keywords": "رمل سن",
+   "en": {
+    "name": "Washed Building Sand – 1 Ton Bulk Bag",
+    "short": "Clean washed sand, screened for mortar, plaster and concrete mixes.",
+    "full": "<p>Clean washed sand, screened for mortar, plaster and concrete mixes.</p><h3>Key features</h3><ul><li>Salt-free and silt-free</li><li>Fine grading 0–4 mm</li><li>Reinforced 1-ton bulk bag</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Salt-free and silt-free",
+     "Fine grading 0–4 mm",
+     "Reinforced 1-ton bulk bag"
+    ]
+   },
+   "ar": {
+    "name": "رمل بناء مغسول – كيس جامبو 1 طن",
+    "short": "رمل نظيف ومغسول ومنخول مخصص لخلطات المونة واللياسة والخرسانة.",
+    "full": "<p>رمل نظيف ومغسول ومنخول مخصص لخلطات المونة واللياسة والخرسانة.</p><h3>أهم المزايا</h3><ul><li>خالٍ من الأملاح والطين</li><li>تدريج ناعم 0–4 ملم</li><li>كيس جامبو مقوّى سعة 1 طن</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "خالٍ من الأملاح والطين",
+     "تدريج ناعم 0–4 ملم",
+     "كيس جامبو مقوّى سعة 1 طن"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-104",
+   "image": "images/bm-104.png",
+   "price": 165,
+   "oldPrice": 185,
+   "weight": 1200,
+   "stock": 40,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 3,
+   "tags": [
+    "bricks",
+    "masonry"
+   ],
+   "keywords": "طوب طوبة قرميد",
+   "en": {
+    "name": "Red Clay Bricks – Pallet of 500",
+    "short": "Fired red clay bricks with high compressive strength and low water absorption.",
+    "full": "<p>Fired red clay bricks with high compressive strength and low water absorption.</p><h3>Key features</h3><ul><li>Pallet of 500 bricks</li><li>Uniform size 24×11.5×7 cm</li><li>Excellent thermal insulation</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Pallet of 500 bricks",
+     "Uniform size 24×11.5×7 cm",
+     "Excellent thermal insulation"
+    ]
+   },
+   "ar": {
+    "name": "طوب أحمر – طبلية 500 قطعة",
+    "short": "طوب طيني أحمر محروق بمقاومة ضغط عالية وامتصاص ماء منخفض.",
+    "full": "<p>طوب طيني أحمر محروق بمقاومة ضغط عالية وامتصاص ماء منخفض.</p><h3>أهم المزايا</h3><ul><li>طبلية 500 قطعة</li><li>مقاس موحد 24×11.5×7 سم</li><li>عزل حراري ممتاز</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "طبلية 500 قطعة",
+     "مقاس موحد 24×11.5×7 سم",
+     "عزل حراري ممتاز"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-105",
+   "image": "images/bm-105.png",
+   "price": 48,
+   "oldPrice": 0,
+   "weight": 380,
+   "stock": 75,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 4,
+   "tags": [
+    "blocks",
+    "concrete",
+    "wall"
+   ],
+   "keywords": "بلوك طوب اسمنتي",
+   "en": {
+    "name": "Hollow Concrete Blocks 20 cm – Pack of 20",
+    "short": "Lightweight hollow concrete blocks for load-bearing and partition walls.",
+    "full": "<p>Lightweight hollow concrete blocks for load-bearing and partition walls.</p><h3>Key features</h3><ul><li>Thickness 20 cm</li><li>Pack of 20 blocks</li><li>Fast, straight laying</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Thickness 20 cm",
+     "Pack of 20 blocks",
+     "Fast, straight laying"
+    ]
+   },
+   "ar": {
+    "name": "بلوك إسمنتي مفرغ 20 سم – 20 قطعة",
+    "short": "بلوك إسمنتي مفرغ خفيف الوزن للجدران الحاملة والقواطع.",
+    "full": "<p>بلوك إسمنتي مفرغ خفيف الوزن للجدران الحاملة والقواطع.</p><h3>أهم المزايا</h3><ul><li>سماكة 20 سم</li><li>عبوة 20 قطعة</li><li>سهل الرصّ والبناء</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "سماكة 20 سم",
+     "عبوة 20 قطعة",
+     "سهل الرصّ والبناء"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-106",
+   "image": "images/bm-106.png",
+   "price": 92,
+   "oldPrice": 0,
+   "weight": 107,
+   "stock": 120,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 5,
+   "tags": [
+    "rebar",
+    "steel"
+   ],
+   "keywords": "حديد تسليح سيخ اسياخ",
+   "en": {
+    "name": "Steel Rebar 12 mm × 12 m – Bundle of 10",
+    "short": "Ribbed high-yield reinforcement steel bars for columns, beams and slabs.",
+    "full": "<p>Ribbed high-yield reinforcement steel bars for columns, beams and slabs.</p><h3>Key features</h3><ul><li>Grade B500B</li><li>Length 12 m, 10 bars per bundle</li><li>Ribbed for strong concrete bond</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Grade B500B",
+     "Length 12 m, 10 bars per bundle",
+     "Ribbed for strong concrete bond"
+    ]
+   },
+   "ar": {
+    "name": "حديد تسليح 12 ملم × 12 م – حزمة 10 أسياخ",
+    "short": "أسياخ حديد تسليح مضلّعة عالية المقاومة للأعمدة والجسور والأسقف.",
+    "full": "<p>أسياخ حديد تسليح مضلّعة عالية المقاومة للأعمدة والجسور والأسقف.</p><h3>أهم المزايا</h3><ul><li>درجة B500B</li><li>طول 12 م، 10 أسياخ بالحزمة</li><li>سطح مضلّع لالتصاق قوي بالخرسانة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "درجة B500B",
+     "طول 12 م، 10 أسياخ بالحزمة",
+     "سطح مضلّع لالتصاق قوي بالخرسانة"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-107",
+   "image": "images/bm-107.png",
+   "price": 38,
+   "oldPrice": 0,
+   "weight": 26,
+   "stock": 85,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 6,
+   "tags": [
+    "mesh",
+    "steel",
+    "slab"
+   ],
+   "keywords": "شبك حديد شبك مشبك",
+   "en": {
+    "name": "Welded Wire Mesh 2 × 6 m (Ø5 mm)",
+    "short": "Galvanised welded mesh sheet for slabs, floors and plaster reinforcement.",
+    "full": "<p>Galvanised welded mesh sheet for slabs, floors and plaster reinforcement.</p><h3>Key features</h3><ul><li>Mesh 15×15 cm</li><li>Wire diameter 5 mm</li><li>Sheet 2 × 6 m</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Mesh 15×15 cm",
+     "Wire diameter 5 mm",
+     "Sheet 2 × 6 m"
+    ]
+   },
+   "ar": {
+    "name": "شبك حديد ملحوم 2 × 6 م (قطر 5 ملم)",
+    "short": "شبك حديد ملحوم مجلفن للأسقف والأرضيات وتسليح اللياسة.",
+    "full": "<p>شبك حديد ملحوم مجلفن للأسقف والأرضيات وتسليح اللياسة.</p><h3>أهم المزايا</h3><ul><li>فتحات 15×15 سم</li><li>قطر السلك 5 ملم</li><li>مقاس اللوح 2 × 6 م</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "فتحات 15×15 سم",
+     "قطر السلك 5 ملم",
+     "مقاس اللوح 2 × 6 م"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-108",
+   "image": "images/bm-108.png",
+   "price": 7.8,
+   "oldPrice": 0,
+   "weight": 40,
+   "stock": 380,
+   "showOnHomepage": false,
+   "markAsNew": true,
+   "order": 7,
+   "tags": [
+    "plaster",
+    "mortar"
+   ],
+   "keywords": "لياسة محارة قصارة",
+   "en": {
+    "name": "Ready-Mix Plaster 40 kg",
+    "short": "Ready-to-mix cement plaster for smooth interior and exterior wall rendering.",
+    "full": "<p>Ready-to-mix cement plaster for smooth interior and exterior wall rendering.</p><h3>Key features</h3><ul><li>Just add water</li><li>Smooth, crack-resistant finish</li><li>Coverage ≈ 2.2 m² at 1 cm</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Just add water",
+     "Smooth, crack-resistant finish",
+     "Coverage ≈ 2.2 m² at 1 cm"
+    ]
+   },
+   "ar": {
+    "name": "لياسة جاهزة 40 كغ",
+    "short": "لياسة إسمنتية جاهزة للخلط لتسوية الجدران الداخلية والخارجية.",
+    "full": "<p>لياسة إسمنتية جاهزة للخلط لتسوية الجدران الداخلية والخارجية.</p><h3>أهم المزايا</h3><ul><li>يُضاف الماء فقط</li><li>سطح ناعم ومقاوم للتشقق</li><li>تغطية ≈ 2.2 م² بسماكة 1 سم</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "يُضاف الماء فقط",
+     "سطح ناعم ومقاوم للتشقق",
+     "تغطية ≈ 2.2 م² بسماكة 1 سم"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-109",
+   "image": "images/bm-109.png",
+   "price": 8.4,
+   "oldPrice": 0,
+   "weight": 25,
+   "stock": 340,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 8,
+   "tags": [
+    "tile",
+    "adhesive",
+    "glue"
+   ],
+   "keywords": "لاصق بلاط غراء سيراميك",
+   "en": {
+    "name": "Tile Adhesive 25 kg (C2)",
+    "short": "High-bond cement tile adhesive for ceramic and porcelain on floors and walls.",
+    "full": "<p>High-bond cement tile adhesive for ceramic and porcelain on floors and walls.</p><h3>Key features</h3><ul><li>Class C2 improved adhesive</li><li>Open time 30 minutes</li><li>Suitable for large-format tiles</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Class C2 improved adhesive",
+     "Open time 30 minutes",
+     "Suitable for large-format tiles"
+    ]
+   },
+   "ar": {
+    "name": "لاصق بلاط 25 كغ (C2)",
+    "short": "لاصق بلاط إسمنتي عالي الالتصاق للسيراميك والبورسلان على الأرضيات والجدران.",
+    "full": "<p>لاصق بلاط إسمنتي عالي الالتصاق للسيراميك والبورسلان على الأرضيات والجدران.</p><h3>أهم المزايا</h3><ul><li>فئة C2 محسّن</li><li>زمن عمل 30 دقيقة</li><li>مناسب للبلاط كبير المقاس</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "فئة C2 محسّن",
+     "زمن عمل 30 دقيقة",
+     "مناسب للبلاط كبير المقاس"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-110",
+   "image": "images/bm-110.png",
+   "price": 29,
+   "oldPrice": 34,
+   "weight": 28,
+   "stock": 210,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 9,
+   "tags": [
+    "tiles",
+    "porcelain",
+    "floor"
+   ],
+   "keywords": "بلاط بورسلان ارضيات سيراميك",
+   "en": {
+    "name": "Porcelain Floor Tiles 60×60 cm – Box of 4 (1.44 m²)",
+    "short": "Polished porcelain floor tiles with a marble look, scratch and stain resistant.",
+    "full": "<p>Polished porcelain floor tiles with a marble look, scratch and stain resistant.</p><h3>Key features</h3><ul><li>Size 60×60 cm</li><li>Water absorption < 0.5%</li><li>Box covers 1.44 m²</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Size 60×60 cm",
+     "Water absorption < 0.5%",
+     "Box covers 1.44 m²"
+    ]
+   },
+   "ar": {
+    "name": "بلاط بورسلان للأرضيات 60×60 سم – صندوق 4 قطع (1.44 م²)",
+    "short": "بلاط بورسلان مصقول بمظهر الرخام ومقاوم للخدش والبقع.",
+    "full": "<p>بلاط بورسلان مصقول بمظهر الرخام ومقاوم للخدش والبقع.</p><h3>أهم المزايا</h3><ul><li>المقاس 60×60 سم</li><li>امتصاص ماء أقل من 0.5%</li><li>الصندوق يغطي 1.44 م²</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "المقاس 60×60 سم",
+     "امتصاص ماء أقل من 0.5%",
+     "الصندوق يغطي 1.44 م²"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-111",
+   "image": "images/bm-111.png",
+   "price": 18,
+   "oldPrice": 0,
+   "weight": 24,
+   "stock": 260,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 10,
+   "tags": [
+    "tiles",
+    "ceramic",
+    "wall"
+   ],
+   "keywords": "بلاط سيراميك جدران حمام مطبخ",
+   "en": {
+    "name": "Ceramic Wall Tiles 30×60 cm – Box of 6 (1.08 m²)",
+    "short": "Glossy ceramic wall tiles for kitchens and bathrooms.",
+    "full": "<p>Glossy ceramic wall tiles for kitchens and bathrooms.</p><h3>Key features</h3><ul><li>Glossy glazed finish</li><li>Easy to clean</li><li>Box covers 1.08 m²</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Glossy glazed finish",
+     "Easy to clean",
+     "Box covers 1.08 m²"
+    ]
+   },
+   "ar": {
+    "name": "بلاط سيراميك للجدران 30×60 سم – صندوق 6 قطع (1.08 م²)",
+    "short": "بلاط سيراميك لامع للجدران مخصص للمطابخ والحمامات.",
+    "full": "<p>بلاط سيراميك لامع للجدران مخصص للمطابخ والحمامات.</p><h3>أهم المزايا</h3><ul><li>سطح مزجّج لامع</li><li>سهل التنظيف</li><li>الصندوق يغطي 1.08 م²</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "سطح مزجّج لامع",
+     "سهل التنظيف",
+     "الصندوق يغطي 1.08 م²"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-112",
+   "image": "images/bm-112.png",
+   "price": 34,
+   "oldPrice": 0,
+   "weight": 32,
+   "stock": 140,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 11,
+   "tags": [
+    "waterproofing",
+    "roof",
+    "bitumen"
+   ],
+   "keywords": "عزل مائي بيتومين رول عزل",
+   "en": {
+    "name": "Bitumen Waterproofing Membrane – 10 m² Roll",
+    "short": "SBS-modified bitumen membrane for roofs, foundations and wet areas.",
+    "full": "<p>SBS-modified bitumen membrane for roofs, foundations and wet areas.</p><h3>Key features</h3><ul><li>Thickness 4 mm</li><li>Torch-applied</li><li>Roll 1 × 10 m</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Thickness 4 mm",
+     "Torch-applied",
+     "Roll 1 × 10 m"
+    ]
+   },
+   "ar": {
+    "name": "لفة عزل مائي بيتومين – 10 م²",
+    "short": "عزل بيتوميني معدّل SBS للأسطح والأساسات والمناطق الرطبة.",
+    "full": "<p>عزل بيتوميني معدّل SBS للأسطح والأساسات والمناطق الرطبة.</p><h3>أهم المزايا</h3><ul><li>سماكة 4 ملم</li><li>يُركّب بالشعلة</li><li>اللفة 1 × 10 م</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "سماكة 4 ملم",
+     "يُركّب بالشعلة",
+     "اللفة 1 × 10 م"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-113",
+   "image": "images/bm-113.png",
+   "price": 6.9,
+   "oldPrice": 0,
+   "weight": 18,
+   "stock": 600,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 12,
+   "tags": [
+    "gypsum",
+    "drywall",
+    "ceiling"
+   ],
+   "keywords": "جبس جبسوم بورد سقف مستعار",
+   "en": {
+    "name": "Gypsum Board 12.5 mm (2.4 × 1.2 m)",
+    "short": "Standard gypsum plasterboard for partitions and false ceilings.",
+    "full": "<p>Standard gypsum plasterboard for partitions and false ceilings.</p><h3>Key features</h3><ul><li>Thickness 12.5 mm</li><li>Tapered edges for smooth joints</li><li>Fire-resistant core</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Thickness 12.5 mm",
+     "Tapered edges for smooth joints",
+     "Fire-resistant core"
+    ]
+   },
+   "ar": {
+    "name": "لوح جبس بورد 12.5 ملم (2.4 × 1.2 م)",
+    "short": "ألواح جبس بورد قياسية للقواطع والأسقف المستعارة.",
+    "full": "<p>ألواح جبس بورد قياسية للقواطع والأسقف المستعارة.</p><h3>أهم المزايا</h3><ul><li>سماكة 12.5 ملم</li><li>حواف مائلة لوصلات ناعمة</li><li>قلب مقاوم للحريق</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "سماكة 12.5 ملم",
+     "حواف مائلة لوصلات ناعمة",
+     "قلب مقاوم للحريق"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-114",
+   "image": "images/bm-114.png",
+   "price": 11.5,
+   "oldPrice": 0,
+   "weight": 8,
+   "stock": 320,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 13,
+   "tags": [
+    "pipe",
+    "pvc",
+    "plumbing"
+   ],
+   "keywords": "انبوب مواسير بي في سي صرف",
+   "en": {
+    "name": "PVC Drainage Pipe 110 mm × 3 m",
+    "short": "Heavy-duty PVC pipe for drainage and sewage lines.",
+    "full": "<p>Heavy-duty PVC pipe for drainage and sewage lines.</p><h3>Key features</h3><ul><li>Diameter 110 mm</li><li>Length 3 m</li><li>Chemical and corrosion resistant</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Diameter 110 mm",
+     "Length 3 m",
+     "Chemical and corrosion resistant"
+    ]
+   },
+   "ar": {
+    "name": "أنبوب صرف PVC قطر 110 ملم × 3 م",
+    "short": "أنبوب PVC شديد التحمل لخطوط الصرف الصحي ومياه الأمطار.",
+    "full": "<p>أنبوب PVC شديد التحمل لخطوط الصرف الصحي ومياه الأمطار.</p><h3>أهم المزايا</h3><ul><li>القطر 110 ملم</li><li>الطول 3 م</li><li>مقاوم للمواد الكيميائية والصدأ</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "القطر 110 ملم",
+     "الطول 3 م",
+     "مقاوم للمواد الكيميائية والصدأ"
+    ]
+   }
+  },
+  {
+   "category": 0,
+   "sku": "BM-115",
+   "image": "images/bm-115.png",
+   "price": 22,
+   "oldPrice": 26,
+   "weight": 6,
+   "stock": 150,
+   "showOnHomepage": false,
+   "markAsNew": true,
+   "order": 14,
+   "tags": [
+    "insulation",
+    "thermal",
+    "acoustic"
+   ],
+   "keywords": "عزل حراري صوف صخري",
+   "en": {
+    "name": "Rock Wool Insulation Panel 5 cm (0.6 × 1.2 m)",
+    "short": "Thermal and acoustic insulation panel, non-combustible Euroclass A1.",
+    "full": "<p>Thermal and acoustic insulation panel, non-combustible Euroclass A1.</p><h3>Key features</h3><ul><li>Thickness 5 cm</li><li>Thermal conductivity 0.038 W/mK</li><li>Non-combustible</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Thickness 5 cm",
+     "Thermal conductivity 0.038 W/mK",
+     "Non-combustible"
+    ]
+   },
+   "ar": {
+    "name": "لوح عزل صوف صخري 5 سم (0.6 × 1.2 م)",
+    "short": "لوح عزل حراري وصوتي غير قابل للاشتعال حسب التصنيف الأوروبي A1.",
+    "full": "<p>لوح عزل حراري وصوتي غير قابل للاشتعال حسب التصنيف الأوروبي A1.</p><h3>أهم المزايا</h3><ul><li>السماكة 5 سم</li><li>موصلية حرارية 0.038 واط/م.ك</li><li>غير قابل للاشتعال</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "السماكة 5 سم",
+     "موصلية حرارية 0.038 واط/م.ك",
+     "غير قابل للاشتعال"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-201",
+   "image": "images/pc-201.png",
+   "price": 9.5,
+   "oldPrice": 0,
+   "weight": 0.4,
+   "stock": 500,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 0,
+   "tags": [
+    "helmet",
+    "head protection"
+   ],
+   "keywords": "خوذة خوذه هلمت راس",
+   "en": {
+    "name": "Safety Helmet (Hard Hat) – Yellow",
+    "short": "ABS safety helmet with ratchet adjustment and 4-point chin strap anchor.",
+    "full": "<p>ABS safety helmet with ratchet adjustment and 4-point chin strap anchor.</p><h3>Key features</h3><ul><li>EN 397 certified</li><li>Ratchet size adjustment</li><li>Ventilated, UV-stabilised</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "EN 397 certified",
+     "Ratchet size adjustment",
+     "Ventilated, UV-stabilised"
+    ]
+   },
+   "ar": {
+    "name": "خوذة أمان (هلمت) – أصفر",
+    "short": "خوذة أمان من مادة ABS مع ضبط دوّار ونقاط تثبيت لحزام الذقن.",
+    "full": "<p>خوذة أمان من مادة ABS مع ضبط دوّار ونقاط تثبيت لحزام الذقن.</p><h3>أهم المزايا</h3><ul><li>معتمدة EN 397</li><li>ضبط دوّار للمقاس</li><li>تهوية جيدة ومقاومة للأشعة فوق البنفسجية</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "معتمدة EN 397",
+     "ضبط دوّار للمقاس",
+     "تهوية جيدة ومقاومة للأشعة فوق البنفسجية"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-202",
+   "image": "images/pc-202.png",
+   "price": 24,
+   "oldPrice": 29,
+   "weight": 0.7,
+   "stock": 180,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 1,
+   "tags": [
+    "helmet",
+    "face shield"
+   ],
+   "keywords": "خوذة واقي وجه",
+   "en": {
+    "name": "Safety Helmet with Face Shield",
+    "short": "Helmet with flip-up polycarbonate face shield for grinding and cutting.",
+    "full": "<p>Helmet with flip-up polycarbonate face shield for grinding and cutting.</p><h3>Key features</h3><ul><li>Clear polycarbonate shield</li><li>Flip-up design</li><li>Impact resistant</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Clear polycarbonate shield",
+     "Flip-up design",
+     "Impact resistant"
+    ]
+   },
+   "ar": {
+    "name": "خوذة أمان مع واقي وجه",
+    "short": "خوذة مع واقي وجه شفاف قابل للرفع مخصص للجلخ والقص.",
+    "full": "<p>خوذة مع واقي وجه شفاف قابل للرفع مخصص للجلخ والقص.</p><h3>أهم المزايا</h3><ul><li>واقي بولي كربونات شفاف</li><li>تصميم قابل للرفع</li><li>مقاوم للصدمات</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "واقي بولي كربونات شفاف",
+     "تصميم قابل للرفع",
+     "مقاوم للصدمات"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-203",
+   "image": "images/pc-203.png",
+   "price": 7.5,
+   "oldPrice": 0,
+   "weight": 0.25,
+   "stock": 700,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 2,
+   "tags": [
+    "vest",
+    "hi-vis",
+    "reflective"
+   ],
+   "keywords": "سترة صدرية عاكسة فيست",
+   "en": {
+    "name": "Hi-Vis Safety Vest – Orange",
+    "short": "High-visibility vest with reflective bands for day and night work.",
+    "full": "<p>High-visibility vest with reflective bands for day and night work.</p><h3>Key features</h3><ul><li>EN ISO 20471 Class 2</li><li>2 horizontal + 2 vertical reflective bands</li><li>Zip front, breathable mesh</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "EN ISO 20471 Class 2",
+     "2 horizontal + 2 vertical reflective bands",
+     "Zip front, breathable mesh"
+    ]
+   },
+   "ar": {
+    "name": "سترة أمان عاكسة – برتقالي",
+    "short": "سترة عالية الوضوح بأشرطة عاكسة للعمل نهارًا وليلًا.",
+    "full": "<p>سترة عالية الوضوح بأشرطة عاكسة للعمل نهارًا وليلًا.</p><h3>أهم المزايا</h3><ul><li>EN ISO 20471 فئة 2</li><li>شريطان أفقيان وشريطان عموديان عاكسان</li><li>سحّاب أمامي وقماش شبكي يسمح بالتهوية</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "EN ISO 20471 فئة 2",
+     "شريطان أفقيان وشريطان عموديان عاكسان",
+     "سحّاب أمامي وقماش شبكي يسمح بالتهوية"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-204",
+   "image": "images/pc-204.png",
+   "price": 54,
+   "oldPrice": 64,
+   "weight": 1.5,
+   "stock": 120,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 3,
+   "tags": [
+    "boots",
+    "shoes",
+    "footwear"
+   ],
+   "keywords": "حذاء جزمة بوت حذاء امان",
+   "en": {
+    "name": "Steel Toe Safety Boots S3",
+    "short": "Waterproof leather safety boots with steel toe cap and anti-puncture midsole.",
+    "full": "<p>Waterproof leather safety boots with steel toe cap and anti-puncture midsole.</p><h3>Key features</h3><ul><li>S3 rated, steel toe cap</li><li>Anti-slip rubber outsole</li><li>Anti-puncture steel midsole</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "S3 rated, steel toe cap",
+     "Anti-slip rubber outsole",
+     "Anti-puncture steel midsole"
+    ]
+   },
+   "ar": {
+    "name": "حذاء أمان بمقدمة فولاذية S3",
+    "short": "حذاء أمان جلدي مقاوم للماء بمقدمة فولاذية ونعل وسطي مضاد للثقب.",
+    "full": "<p>حذاء أمان جلدي مقاوم للماء بمقدمة فولاذية ونعل وسطي مضاد للثقب.</p><h3>أهم المزايا</h3><ul><li>تصنيف S3 بمقدمة فولاذية</li><li>نعل مطاطي مانع للانزلاق</li><li>نعل وسطي فولاذي مضاد للثقب</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "تصنيف S3 بمقدمة فولاذية",
+     "نعل مطاطي مانع للانزلاق",
+     "نعل وسطي فولاذي مضاد للثقب"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-205",
+   "image": "images/pc-205.png",
+   "price": 6.9,
+   "oldPrice": 0,
+   "weight": 0.1,
+   "stock": 800,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 4,
+   "tags": [
+    "gloves",
+    "hand protection"
+   ],
+   "keywords": "قفازات كفوف جونتي",
+   "en": {
+    "name": "Cut-Resistant Work Gloves (Level 5)",
+    "short": "Nitrile-coated gloves with high cut resistance and a firm, comfortable grip.",
+    "full": "<p>Nitrile-coated gloves with high cut resistance and a firm, comfortable grip.</p><h3>Key features</h3><ul><li>Cut level 5</li><li>Nitrile palm coating</li><li>Breathable knit back</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Cut level 5",
+     "Nitrile palm coating",
+     "Breathable knit back"
+    ]
+   },
+   "ar": {
+    "name": "قفازات عمل مقاومة للقطع (مستوى 5)",
+    "short": "قفازات مغلفة بالنتريل بمقاومة قطع عالية وقبضة ثابتة ومريحة.",
+    "full": "<p>قفازات مغلفة بالنتريل بمقاومة قطع عالية وقبضة ثابتة ومريحة.</p><h3>أهم المزايا</h3><ul><li>مقاومة قطع مستوى 5</li><li>طبقة نتريل على الكف</li><li>ظهر منسوج يسمح بالتهوية</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "مقاومة قطع مستوى 5",
+     "طبقة نتريل على الكف",
+     "ظهر منسوج يسمح بالتهوية"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-206",
+   "image": "images/pc-206.png",
+   "price": 12,
+   "oldPrice": 0,
+   "weight": 0.3,
+   "stock": 260,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 5,
+   "tags": [
+    "gloves",
+    "welding"
+   ],
+   "keywords": "قفازات لحام جلد",
+   "en": {
+    "name": "Leather Welding Gloves",
+    "short": "Heat-resistant cowhide gloves with long cuff for welding and hot work.",
+    "full": "<p>Heat-resistant cowhide gloves with long cuff for welding and hot work.</p><h3>Key features</h3><ul><li>Heat resistant</li><li>Reinforced palm and thumb</li><li>Long protective cuff</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Heat resistant",
+     "Reinforced palm and thumb",
+     "Long protective cuff"
+    ]
+   },
+   "ar": {
+    "name": "قفازات لحام جلدية",
+    "short": "قفازات جلد بقري مقاومة للحرارة بساعد طويل للحام والأعمال الساخنة.",
+    "full": "<p>قفازات جلد بقري مقاومة للحرارة بساعد طويل للحام والأعمال الساخنة.</p><h3>أهم المزايا</h3><ul><li>مقاومة للحرارة</li><li>كف وإبهام مقوّيان</li><li>ساعد طويل للحماية</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "مقاومة للحرارة",
+     "كف وإبهام مقوّيان",
+     "ساعد طويل للحماية"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-207",
+   "image": "images/pc-207.png",
+   "price": 5.9,
+   "oldPrice": 0,
+   "weight": 0.1,
+   "stock": 650,
+   "showOnHomepage": false,
+   "markAsNew": true,
+   "order": 6,
+   "tags": [
+    "goggles",
+    "eye protection"
+   ],
+   "keywords": "نظارات نظارة عيون حماية",
+   "en": {
+    "name": "Anti-Fog Safety Goggles",
+    "short": "Wrap-around safety goggles with anti-scratch, anti-fog lenses and vented sides.",
+    "full": "<p>Wrap-around safety goggles with anti-scratch, anti-fog lenses and vented sides.</p><h3>Key features</h3><ul><li>Anti-fog and anti-scratch</li><li>Fits over prescription glasses</li><li>99% UV protection</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Anti-fog and anti-scratch",
+     "Fits over prescription glasses",
+     "99% UV protection"
+    ]
+   },
+   "ar": {
+    "name": "نظارات أمان مضادة للضباب",
+    "short": "نظارات أمان محيطية بعدسات مضادة للخدش والضباب وفتحات تهوية جانبية.",
+    "full": "<p>نظارات أمان محيطية بعدسات مضادة للخدش والضباب وفتحات تهوية جانبية.</p><h3>أهم المزايا</h3><ul><li>مضادة للضباب والخدش</li><li>تناسب فوق النظارات الطبية</li><li>حماية 99% من الأشعة فوق البنفسجية</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "مضادة للضباب والخدش",
+     "تناسب فوق النظارات الطبية",
+     "حماية 99% من الأشعة فوق البنفسجية"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-208",
+   "image": "images/pc-208.png",
+   "price": 14,
+   "oldPrice": 0,
+   "weight": 0.3,
+   "stock": 420,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 7,
+   "tags": [
+    "mask",
+    "dust",
+    "respiratory"
+   ],
+   "keywords": "كمامة قناع غبار تنفس",
+   "en": {
+    "name": "N95 Dust Masks – Box of 20",
+    "short": "Folding N95 particulate respirators for dust, sanding and cement work.",
+    "full": "<p>Folding N95 particulate respirators for dust, sanding and cement work.</p><h3>Key features</h3><ul><li>Filters ≥95% of particles</li><li>Adjustable nose clip</li><li>Box of 20 masks</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Filters ≥95% of particles",
+     "Adjustable nose clip",
+     "Box of 20 masks"
+    ]
+   },
+   "ar": {
+    "name": "كمامات غبار N95 – علبة 20 قطعة",
+    "short": "كمامات N95 قابلة للطي للحماية من الغبار والصنفرة وأعمال الإسمنت.",
+    "full": "<p>كمامات N95 قابلة للطي للحماية من الغبار والصنفرة وأعمال الإسمنت.</p><h3>أهم المزايا</h3><ul><li>تحجب 95% من الجسيمات</li><li>مشبك أنف قابل للتعديل</li><li>علبة 20 كمامة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "تحجب 95% من الجسيمات",
+     "مشبك أنف قابل للتعديل",
+     "علبة 20 كمامة"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-209",
+   "image": "images/pc-209.png",
+   "price": 38,
+   "oldPrice": 0,
+   "weight": 0.5,
+   "stock": 110,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 8,
+   "tags": [
+    "respirator",
+    "paint fumes"
+   ],
+   "keywords": "قناع تنفس جهاز تنفس كمامة فلتر",
+   "en": {
+    "name": "Half-Face Respirator with Filters",
+    "short": "Reusable half-mask respirator with twin cartridges for paint fumes and dust.",
+    "full": "<p>Reusable half-mask respirator with twin cartridges for paint fumes and dust.</p><h3>Key features</h3><ul><li>Twin cartridge filters</li><li>Soft silicone seal</li><li>For paint, solvents and dust</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Twin cartridge filters",
+     "Soft silicone seal",
+     "For paint, solvents and dust"
+    ]
+   },
+   "ar": {
+    "name": "جهاز تنفس نصف وجه مع فلاتر",
+    "short": "قناع تنفس نصفي قابل لإعادة الاستخدام بفلترين لأبخرة الدهان والغبار.",
+    "full": "<p>قناع تنفس نصفي قابل لإعادة الاستخدام بفلترين لأبخرة الدهان والغبار.</p><h3>أهم المزايا</h3><ul><li>فلتران مزدوجان</li><li>حشوة سيليكون ناعمة</li><li>للدهانات والمذيبات والغبار</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "فلتران مزدوجان",
+     "حشوة سيليكون ناعمة",
+     "للدهانات والمذيبات والغبار"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-210",
+   "image": "images/pc-210.png",
+   "price": 15,
+   "oldPrice": 0,
+   "weight": 0.3,
+   "stock": 240,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 9,
+   "tags": [
+    "ear",
+    "noise",
+    "hearing"
+   ],
+   "keywords": "سماعات اذن ضجيج سمع",
+   "en": {
+    "name": "Noise-Reduction Ear Muffs (SNR 28 dB)",
+    "short": "Comfortable ear defenders for drilling, breaking and heavy machinery.",
+    "full": "<p>Comfortable ear defenders for drilling, breaking and heavy machinery.</p><h3>Key features</h3><ul><li>SNR 28 dB</li><li>Padded adjustable headband</li><li>Foldable for storage</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "SNR 28 dB",
+     "Padded adjustable headband",
+     "Foldable for storage"
+    ]
+   },
+   "ar": {
+    "name": "سماعات حماية من الضجيج (SNR 28 ديسيبل)",
+    "short": "سماعات حماية مريحة للأذن أثناء الحفر والكسر والآلات الثقيلة.",
+    "full": "<p>سماعات حماية مريحة للأذن أثناء الحفر والكسر والآلات الثقيلة.</p><h3>أهم المزايا</h3><ul><li>خفض ضجيج 28 ديسيبل</li><li>عصابة رأس مبطنة وقابلة للتعديل</li><li>قابلة للطي</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "خفض ضجيج 28 ديسيبل",
+     "عصابة رأس مبطنة وقابلة للتعديل",
+     "قابلة للطي"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-211",
+   "image": "images/pc-211.png",
+   "price": 9,
+   "oldPrice": 0,
+   "weight": 0.2,
+   "stock": 500,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 10,
+   "tags": [
+    "ear plugs",
+    "hearing"
+   ],
+   "keywords": "سدادات اذن اذان",
+   "en": {
+    "name": "Foam Ear Plugs – 50 Pairs",
+    "short": "Soft disposable foam ear plugs with corded option for all-day comfort.",
+    "full": "<p>Soft disposable foam ear plugs with corded option for all-day comfort.</p><h3>Key features</h3><ul><li>SNR 36 dB</li><li>50 pairs per box</li><li>Hypoallergenic foam</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "SNR 36 dB",
+     "50 pairs per box",
+     "Hypoallergenic foam"
+    ]
+   },
+   "ar": {
+    "name": "سدادات أذن إسفنجية – 50 زوجًا",
+    "short": "سدادات أذن إسفنجية ناعمة للاستخدام الواحد بخيار الحبل لراحة طوال اليوم.",
+    "full": "<p>سدادات أذن إسفنجية ناعمة للاستخدام الواحد بخيار الحبل لراحة طوال اليوم.</p><h3>أهم المزايا</h3><ul><li>خفض ضجيج 36 ديسيبل</li><li>50 زوجًا في العلبة</li><li>إسفنج غير مسبب للحساسية</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "خفض ضجيج 36 ديسيبل",
+     "50 زوجًا في العلبة",
+     "إسفنج غير مسبب للحساسية"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-212",
+   "image": "images/pc-212.png",
+   "price": 29,
+   "oldPrice": 0,
+   "weight": 0.8,
+   "stock": 200,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 11,
+   "tags": [
+    "coverall",
+    "overall",
+    "workwear"
+   ],
+   "keywords": "بدلة افرول لبس عمل",
+   "en": {
+    "name": "Work Coverall – Royal Blue",
+    "short": "Durable cotton-poly coverall with multiple pockets and reflective trim.",
+    "full": "<p>Durable cotton-poly coverall with multiple pockets and reflective trim.</p><h3>Key features</h3><ul><li>65% poly / 35% cotton, 250 g</li><li>Two-way front zip</li><li>Reflective tape on arms and legs</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "65% poly / 35% cotton, 250 g",
+     "Two-way front zip",
+     "Reflective tape on arms and legs"
+    ]
+   },
+   "ar": {
+    "name": "بدلة عمل كاملة (أفرول) – أزرق ملكي",
+    "short": "بدلة عمل متينة من القطن والبوليستر بجيوب متعددة وأشرطة عاكسة.",
+    "full": "<p>بدلة عمل متينة من القطن والبوليستر بجيوب متعددة وأشرطة عاكسة.</p><h3>أهم المزايا</h3><ul><li>65% بوليستر / 35% قطن، 250 غ</li><li>سحّاب أمامي مزدوج</li><li>شريط عاكس على الأذرع والساقين</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "65% بوليستر / 35% قطن، 250 غ",
+     "سحّاب أمامي مزدوج",
+     "شريط عاكس على الأذرع والساقين"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-213",
+   "image": "images/pc-213.png",
+   "price": 33,
+   "oldPrice": 0,
+   "weight": 0.9,
+   "stock": 150,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 12,
+   "tags": [
+    "jacket",
+    "rain",
+    "hi-vis"
+   ],
+   "keywords": "جاكيت معطف مطر عاكس",
+   "en": {
+    "name": "Reflective Rain Jacket – Yellow",
+    "short": "Waterproof hi-vis jacket with hood and taped seams for wet-weather work.",
+    "full": "<p>Waterproof hi-vis jacket with hood and taped seams for wet-weather work.</p><h3>Key features</h3><ul><li>Waterproof taped seams</li><li>Fixed hood</li><li>Reflective bands</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Waterproof taped seams",
+     "Fixed hood",
+     "Reflective bands"
+    ]
+   },
+   "ar": {
+    "name": "جاكيت مطر عاكس – أصفر",
+    "short": "جاكيت مقاوم للماء عالي الوضوح مع غطاء رأس ودرزات ملحومة لأعمال الطقس الماطر.",
+    "full": "<p>جاكيت مقاوم للماء عالي الوضوح مع غطاء رأس ودرزات ملحومة لأعمال الطقس الماطر.</p><h3>أهم المزايا</h3><ul><li>مقاوم للماء بدرزات ملحومة</li><li>غطاء رأس ثابت</li><li>أشرطة عاكسة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "مقاوم للماء بدرزات ملحومة",
+     "غطاء رأس ثابت",
+     "أشرطة عاكسة"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-214",
+   "image": "images/pc-214.png",
+   "price": 17,
+   "oldPrice": 0,
+   "weight": 0.6,
+   "stock": 230,
+   "showOnHomepage": false,
+   "markAsNew": true,
+   "order": 13,
+   "tags": [
+    "knee pads",
+    "tiling"
+   ],
+   "keywords": "واقي ركبة ركبه",
+   "en": {
+    "name": "Professional Knee Pads",
+    "short": "Gel-cushioned knee pads with hard shell for tiling and floor work.",
+    "full": "<p>Gel-cushioned knee pads with hard shell for tiling and floor work.</p><h3>Key features</h3><ul><li>Gel cushion</li><li>Hard-shell cap</li><li>Adjustable straps</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Gel cushion",
+     "Hard-shell cap",
+     "Adjustable straps"
+    ]
+   },
+   "ar": {
+    "name": "واقيات ركبة احترافية",
+    "short": "واقيات ركبة بوسادة جل وغلاف صلب لأعمال البلاط والأرضيات.",
+    "full": "<p>واقيات ركبة بوسادة جل وغلاف صلب لأعمال البلاط والأرضيات.</p><h3>أهم المزايا</h3><ul><li>وسادة جل</li><li>غلاف خارجي صلب</li><li>أحزمة قابلة للتعديل</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "وسادة جل",
+     "غلاف خارجي صلب",
+     "أحزمة قابلة للتعديل"
+    ]
+   }
+  },
+  {
+   "category": 1,
+   "sku": "PC-215",
+   "image": "images/pc-215.png",
+   "price": 46,
+   "oldPrice": 55,
+   "weight": 1.4,
+   "stock": 90,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 14,
+   "tags": [
+    "harness",
+    "fall protection",
+    "height"
+   ],
+   "keywords": "حزام امان سقوط ارتفاع",
+   "en": {
+    "name": "Full-Body Safety Harness",
+    "short": "Full-body fall-arrest harness with dorsal D-ring and adjustable leg straps.",
+    "full": "<p>Full-body fall-arrest harness with dorsal D-ring and adjustable leg straps.</p><h3>Key features</h3><ul><li>EN 361 certified</li><li>Dorsal D-ring</li><li>Padded shoulders and legs</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "EN 361 certified",
+     "Dorsal D-ring",
+     "Padded shoulders and legs"
+    ]
+   },
+   "ar": {
+    "name": "حزام أمان كامل للجسم",
+    "short": "حزام إيقاف سقوط كامل للجسم مع حلقة D خلفية وأحزمة ساق قابلة للتعديل.",
+    "full": "<p>حزام إيقاف سقوط كامل للجسم مع حلقة D خلفية وأحزمة ساق قابلة للتعديل.</p><h3>أهم المزايا</h3><ul><li>معتمد EN 361</li><li>حلقة D خلفية</li><li>أكتاف وأرجل مبطنة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "معتمد EN 361",
+     "حلقة D خلفية",
+     "أكتاف وأرجل مبطنة"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-301",
+   "image": "images/ce-301.png",
+   "price": 79,
+   "oldPrice": 0,
+   "weight": 1.8,
+   "stock": 90,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 0,
+   "tags": [
+    "drill",
+    "cordless",
+    "power tool"
+   ],
+   "keywords": "دريل مثقاب شنيور لاسلكي",
+   "en": {
+    "name": "18V Cordless Drill Driver Kit",
+    "short": "Compact 2-speed drill driver with two Li-ion batteries, charger and carry case.",
+    "full": "<p>Compact 2-speed drill driver with two Li-ion batteries, charger and carry case.</p><h3>Key features</h3><ul><li>18V, 2 × 2.0 Ah Li-ion</li><li>45 Nm torque, 2 speeds</li><li>LED work light</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "18V, 2 × 2.0 Ah Li-ion",
+     "45 Nm torque, 2 speeds",
+     "LED work light"
+    ]
+   },
+   "ar": {
+    "name": "دريل لاسلكي 18 فولت (طقم كامل)",
+    "short": "دريل لاسلكي مدمج بسرعتين مع بطاريتي ليثيوم وشاحن وحقيبة حمل.",
+    "full": "<p>دريل لاسلكي مدمج بسرعتين مع بطاريتي ليثيوم وشاحن وحقيبة حمل.</p><h3>أهم المزايا</h3><ul><li>18 فولت، بطاريتان 2.0 أمبير</li><li>عزم 45 نيوتن.متر وسرعتان</li><li>إضاءة LED</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "18 فولت، بطاريتان 2.0 أمبير",
+     "عزم 45 نيوتن.متر وسرعتان",
+     "إضاءة LED"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-302",
+   "image": "images/ce-302.png",
+   "price": 109,
+   "oldPrice": 129,
+   "weight": 3.2,
+   "stock": 60,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 1,
+   "tags": [
+    "hammer drill",
+    "sds",
+    "concrete"
+   ],
+   "keywords": "دريل مطرقة هلتي كسارة حفر خرسانة",
+   "en": {
+    "name": "SDS-Plus Rotary Hammer Drill 850 W",
+    "short": "Powerful rotary hammer for drilling and chiselling in concrete and masonry.",
+    "full": "<p>Powerful rotary hammer for drilling and chiselling in concrete and masonry.</p><h3>Key features</h3><ul><li>850 W, 3 modes</li><li>Impact energy 3.0 J</li><li>Includes 3 SDS-Plus bits</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "850 W, 3 modes",
+     "Impact energy 3.0 J",
+     "Includes 3 SDS-Plus bits"
+    ]
+   },
+   "ar": {
+    "name": "دريل مطرقة SDS-Plus قدرة 850 واط",
+    "short": "دريل مطرقة قوي للحفر والتكسير في الخرسانة والجدران.",
+    "full": "<p>دريل مطرقة قوي للحفر والتكسير في الخرسانة والجدران.</p><h3>أهم المزايا</h3><ul><li>850 واط بثلاثة أوضاع</li><li>طاقة طرق 3.0 جول</li><li>يشمل 3 رؤوس SDS-Plus</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "850 واط بثلاثة أوضاع",
+     "طاقة طرق 3.0 جول",
+     "يشمل 3 رؤوس SDS-Plus"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-303",
+   "image": "images/ce-303.png",
+   "price": 42,
+   "oldPrice": 0,
+   "weight": 2.1,
+   "stock": 140,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 2,
+   "tags": [
+    "grinder",
+    "cutting"
+   ],
+   "keywords": "صاروخ جلخ جلاخة قص",
+   "en": {
+    "name": "Angle Grinder 125 mm 1000 W",
+    "short": "Reliable angle grinder for cutting and grinding metal, tile and masonry.",
+    "full": "<p>Reliable angle grinder for cutting and grinding metal, tile and masonry.</p><h3>Key features</h3><ul><li>1000 W, 11,000 rpm</li><li>Safety guard and side handle</li><li>Soft-start switch</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "1000 W, 11,000 rpm",
+     "Safety guard and side handle",
+     "Soft-start switch"
+    ]
+   },
+   "ar": {
+    "name": "صاروخ جلخ 125 ملم قدرة 1000 واط",
+    "short": "صاروخ جلخ موثوق لقص وجلخ المعادن والبلاط والبناء.",
+    "full": "<p>صاروخ جلخ موثوق لقص وجلخ المعادن والبلاط والبناء.</p><h3>أهم المزايا</h3><ul><li>1000 واط، 11,000 دورة/دقيقة</li><li>واقي أمان ومقبض جانبي</li><li>تشغيل تدريجي</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "1000 واط، 11,000 دورة/دقيقة",
+     "واقي أمان ومقبض جانبي",
+     "تشغيل تدريجي"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-304",
+   "image": "images/ce-304.png",
+   "price": 88,
+   "oldPrice": 0,
+   "weight": 4.1,
+   "stock": 70,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 3,
+   "tags": [
+    "saw",
+    "circular",
+    "wood"
+   ],
+   "keywords": "منشار دائري منشار خشب",
+   "en": {
+    "name": "Circular Saw 185 mm 1400 W",
+    "short": "Precision circular saw for timber, plywood and boards with adjustable depth.",
+    "full": "<p>Precision circular saw for timber, plywood and boards with adjustable depth.</p><h3>Key features</h3><ul><li>1400 W, 5,000 rpm</li><li>Bevel to 45°</li><li>Laser guide and dust port</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "1400 W, 5,000 rpm",
+     "Bevel to 45°",
+     "Laser guide and dust port"
+    ]
+   },
+   "ar": {
+    "name": "منشار دائري 185 ملم قدرة 1400 واط",
+    "short": "منشار دائري دقيق للخشب والأبلكاش والألواح مع ضبط للعمق.",
+    "full": "<p>منشار دائري دقيق للخشب والأبلكاش والألواح مع ضبط للعمق.</p><h3>أهم المزايا</h3><ul><li>1400 واط، 5,000 دورة/دقيقة</li><li>زاوية ميل حتى 45°</li><li>مؤشر ليزر ومخرج غبار</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "1400 واط، 5,000 دورة/دقيقة",
+     "زاوية ميل حتى 45°",
+     "مؤشر ليزر ومخرج غبار"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-305",
+   "image": "images/ce-305.png",
+   "price": 52,
+   "oldPrice": 0,
+   "weight": 2.2,
+   "stock": 95,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 4,
+   "tags": [
+    "jigsaw",
+    "saw"
+   ],
+   "keywords": "منشار جيكسو شفرة",
+   "en": {
+    "name": "Jigsaw 650 W with Blades",
+    "short": "Variable-speed jigsaw for curved and straight cuts in wood, plastic and metal.",
+    "full": "<p>Variable-speed jigsaw for curved and straight cuts in wood, plastic and metal.</p><h3>Key features</h3><ul><li>650 W, orbital action</li><li>Tool-free blade change</li><li>5 blades included</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "650 W, orbital action",
+     "Tool-free blade change",
+     "5 blades included"
+    ]
+   },
+   "ar": {
+    "name": "منشار جيكسو 650 واط مع شفرات",
+    "short": "منشار جيكسو متعدد السرعات للقص المنحني والمستقيم في الخشب والبلاستيك والمعدن.",
+    "full": "<p>منشار جيكسو متعدد السرعات للقص المنحني والمستقيم في الخشب والبلاستيك والمعدن.</p><h3>أهم المزايا</h3><ul><li>650 واط بحركة مدارية</li><li>تغيير الشفرة بلا أدوات</li><li>يشمل 5 شفرات</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "650 واط بحركة مدارية",
+     "تغيير الشفرة بلا أدوات",
+     "يشمل 5 شفرات"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-306",
+   "image": "images/ce-306.png",
+   "price": 389,
+   "oldPrice": 429,
+   "weight": 78,
+   "stock": 25,
+   "showOnHomepage": true,
+   "markAsNew": true,
+   "order": 5,
+   "tags": [
+    "mixer",
+    "concrete",
+    "machine"
+   ],
+   "keywords": "خلاطة اسمنت خلاط خرسانة باطون",
+   "en": {
+    "name": "Concrete Mixer 140 L",
+    "short": "Electric drum concrete mixer with steel drum and sturdy wheeled frame.",
+    "full": "<p>Electric drum concrete mixer with steel drum and sturdy wheeled frame.</p><h3>Key features</h3><ul><li>Drum capacity 140 L</li><li>650 W motor</li><li>Tilting steel drum, large wheels</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Drum capacity 140 L",
+     "650 W motor",
+     "Tilting steel drum, large wheels"
+    ]
+   },
+   "ar": {
+    "name": "خلاطة إسمنت 140 لتر",
+    "short": "خلاطة خرسانة كهربائية بخزان فولاذي وهيكل متين على عجلات.",
+    "full": "<p>خلاطة خرسانة كهربائية بخزان فولاذي وهيكل متين على عجلات.</p><h3>أهم المزايا</h3><ul><li>سعة الخزان 140 لتر</li><li>موتور 650 واط</li><li>خزان فولاذي قابل للإمالة وعجلات كبيرة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "سعة الخزان 140 لتر",
+     "موتور 650 واط",
+     "خزان فولاذي قابل للإمالة وعجلات كبيرة"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-307",
+   "image": "images/ce-307.png",
+   "price": 64,
+   "oldPrice": 0,
+   "weight": 12,
+   "stock": 80,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 6,
+   "tags": [
+    "wheelbarrow",
+    "transport"
+   ],
+   "keywords": "عربة جاري عربيه يد",
+   "en": {
+    "name": "Heavy-Duty Wheelbarrow 100 L",
+    "short": "Galvanised steel wheelbarrow with pneumatic wheel for sand, bricks and concrete.",
+    "full": "<p>Galvanised steel wheelbarrow with pneumatic wheel for sand, bricks and concrete.</p><h3>Key features</h3><ul><li>100 L tray, 200 kg load</li><li>Pneumatic puncture-resistant wheel</li><li>Reinforced steel frame</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "100 L tray, 200 kg load",
+     "Pneumatic puncture-resistant wheel",
+     "Reinforced steel frame"
+    ]
+   },
+   "ar": {
+    "name": "عربة يد (جاري) شديدة التحمل 100 لتر",
+    "short": "عربة يد من الصلب المجلفن بعجلة هوائية لنقل الرمل والطوب والخرسانة.",
+    "full": "<p>عربة يد من الصلب المجلفن بعجلة هوائية لنقل الرمل والطوب والخرسانة.</p><h3>أهم المزايا</h3><ul><li>حوض 100 لتر وحمولة 200 كغ</li><li>عجلة هوائية مقاومة للثقب</li><li>هيكل فولاذي مقوّى</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "حوض 100 لتر وحمولة 200 كغ",
+     "عجلة هوائية مقاومة للثقب",
+     "هيكل فولاذي مقوّى"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-308",
+   "image": "images/ce-308.png",
+   "price": 215,
+   "oldPrice": 0,
+   "weight": 46,
+   "stock": 35,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 7,
+   "tags": [
+    "scaffold",
+    "height"
+   ],
+   "keywords": "سقالات سقاله سقالة",
+   "en": {
+    "name": "Scaffolding Frame Set (2 frames + braces)",
+    "short": "Galvanised steel scaffolding set with cross braces and platform board.",
+    "full": "<p>Galvanised steel scaffolding set with cross braces and platform board.</p><h3>Key features</h3><ul><li>Galvanised steel tube</li><li>Load rating 200 kg/m²</li><li>Quick-lock assembly</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Galvanised steel tube",
+     "Load rating 200 kg/m²",
+     "Quick-lock assembly"
+    ]
+   },
+   "ar": {
+    "name": "طقم سقالات حديد (إطاران مع وصلات تقوية)",
+    "short": "طقم سقالات فولاذية مجلفنة مع وصلات تقوية متقاطعة وأرضية عمل.",
+    "full": "<p>طقم سقالات فولاذية مجلفنة مع وصلات تقوية متقاطعة وأرضية عمل.</p><h3>أهم المزايا</h3><ul><li>أنابيب فولاذية مجلفنة</li><li>تحمّل 200 كغ/م²</li><li>تركيب سريع بالقفل</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "أنابيب فولاذية مجلفنة",
+     "تحمّل 200 كغ/م²",
+     "تركيب سريع بالقفل"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-309",
+   "image": "images/ce-309.png",
+   "price": 119,
+   "oldPrice": 139,
+   "weight": 9,
+   "stock": 55,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 8,
+   "tags": [
+    "ladder",
+    "aluminium"
+   ],
+   "keywords": "سلم درج سلالم",
+   "en": {
+    "name": "Aluminium Extension Ladder 5 m",
+    "short": "Lightweight 2-section aluminium ladder with non-slip feet and rung locks.",
+    "full": "<p>Lightweight 2-section aluminium ladder with non-slip feet and rung locks.</p><h3>Key features</h3><ul><li>Extends to 5 m</li><li>Max load 150 kg</li><li>Non-slip rubber feet</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Extends to 5 m",
+     "Max load 150 kg",
+     "Non-slip rubber feet"
+    ]
+   },
+   "ar": {
+    "name": "سلم ألمنيوم قابل للتمديد 5 م",
+    "short": "سلم ألمنيوم خفيف من قسمين بأقدام مانعة للانزلاق وأقفال للدرجات.",
+    "full": "<p>سلم ألمنيوم خفيف من قسمين بأقدام مانعة للانزلاق وأقفال للدرجات.</p><h3>أهم المزايا</h3><ul><li>يمتد حتى 5 م</li><li>أقصى حمولة 150 كغ</li><li>أقدام مطاطية مانعة للانزلاق</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "يمتد حتى 5 م",
+     "أقصى حمولة 150 كغ",
+     "أقدام مطاطية مانعة للانزلاق"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-310",
+   "image": "images/ce-310.png",
+   "price": 96,
+   "oldPrice": 0,
+   "weight": 0.9,
+   "stock": 65,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 9,
+   "tags": [
+    "laser",
+    "level",
+    "measuring"
+   ],
+   "keywords": "ليزر جهاز قياس ميزان ليزر",
+   "en": {
+    "name": "Self-Leveling Cross-Line Laser Level",
+    "short": "Self-leveling laser projecting horizontal and vertical lines up to 20 m.",
+    "full": "<p>Self-leveling laser projecting horizontal and vertical lines up to 20 m.</p><h3>Key features</h3><ul><li>Range 20 m</li><li>Accuracy ±3 mm / 10 m</li><li>Magnetic wall bracket</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Range 20 m",
+     "Accuracy ±3 mm / 10 m",
+     "Magnetic wall bracket"
+    ]
+   },
+   "ar": {
+    "name": "جهاز ليزر ذاتي التسوية (خطوط متقاطعة)",
+    "short": "جهاز ليزر ذاتي التسوية يُسقط خطوطًا أفقية وعمودية حتى 20 م.",
+    "full": "<p>جهاز ليزر ذاتي التسوية يُسقط خطوطًا أفقية وعمودية حتى 20 م.</p><h3>أهم المزايا</h3><ul><li>مدى 20 م</li><li>دقة ±3 ملم / 10 م</li><li>حامل مغناطيسي للجدار</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "مدى 20 م",
+     "دقة ±3 ملم / 10 م",
+     "حامل مغناطيسي للجدار"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-311",
+   "image": "images/ce-311.png",
+   "price": 21,
+   "oldPrice": 0,
+   "weight": 1.2,
+   "stock": 180,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 10,
+   "tags": [
+    "level",
+    "spirit",
+    "measuring"
+   ],
+   "keywords": "ميزان مياه ميزان ماء ميزان بناء",
+   "en": {
+    "name": "Aluminium Spirit Level 120 cm",
+    "short": "Shock-resistant box-section spirit level with three vials.",
+    "full": "<p>Shock-resistant box-section spirit level with three vials.</p><h3>Key features</h3><ul><li>Length 120 cm</li><li>3 precision vials</li><li>Magnetic option available</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Length 120 cm",
+     "3 precision vials",
+     "Magnetic option available"
+    ]
+   },
+   "ar": {
+    "name": "ميزان مياه ألمنيوم 120 سم",
+    "short": "ميزان مياه ألمنيوم مقاوم للصدمات بثلاث فقاعات قياس.",
+    "full": "<p>ميزان مياه ألمنيوم مقاوم للصدمات بثلاث فقاعات قياس.</p><h3>أهم المزايا</h3><ul><li>الطول 120 سم</li><li>3 فقاعات دقيقة</li><li>متوفر بخاصية المغناطيس</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "الطول 120 سم",
+     "3 فقاعات دقيقة",
+     "متوفر بخاصية المغناطيس"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-312",
+   "image": "images/ce-312.png",
+   "price": 6.5,
+   "oldPrice": 0,
+   "weight": 0.3,
+   "stock": 700,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 11,
+   "tags": [
+    "tape measure",
+    "measuring"
+   ],
+   "keywords": "شريط قياس متر قياس",
+   "en": {
+    "name": "Steel Tape Measure 8 m",
+    "short": "Rugged 8 m tape measure with magnetic hook and auto-lock.",
+    "full": "<p>Rugged 8 m tape measure with magnetic hook and auto-lock.</p><h3>Key features</h3><ul><li>Length 8 m × 25 mm</li><li>Impact-resistant case</li><li>Auto-lock</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Length 8 m × 25 mm",
+     "Impact-resistant case",
+     "Auto-lock"
+    ]
+   },
+   "ar": {
+    "name": "شريط قياس فولاذي 8 م",
+    "short": "شريط قياس متين طول 8 م مع خطاف مغناطيسي وقفل تلقائي.",
+    "full": "<p>شريط قياس متين طول 8 م مع خطاف مغناطيسي وقفل تلقائي.</p><h3>أهم المزايا</h3><ul><li>طول 8 م × عرض 25 ملم</li><li>هيكل مقاوم للصدمات</li><li>قفل تلقائي</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "طول 8 م × عرض 25 ملم",
+     "هيكل مقاوم للصدمات",
+     "قفل تلقائي"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-313",
+   "image": "images/ce-313.png",
+   "price": 18,
+   "oldPrice": 0,
+   "weight": 0.9,
+   "stock": 210,
+   "showOnHomepage": false,
+   "markAsNew": true,
+   "order": 12,
+   "tags": [
+    "trowel",
+    "masonry",
+    "hand tools"
+   ],
+   "keywords": "مالج مالجة مسطرين مالج بناء",
+   "en": {
+    "name": "Masonry Trowel Set – 3 Pieces",
+    "short": "Forged steel trowel set with ergonomic handles for bricklaying and plastering.",
+    "full": "<p>Forged steel trowel set with ergonomic handles for bricklaying and plastering.</p><h3>Key features</h3><ul><li>Brick, pointing and finishing trowels</li><li>Forged carbon steel</li><li>Ergonomic handles</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Brick, pointing and finishing trowels",
+     "Forged carbon steel",
+     "Ergonomic handles"
+    ]
+   },
+   "ar": {
+    "name": "طقم مالج بناء – 3 قطع",
+    "short": "طقم مالج من الفولاذ المطروق بمقابض مريحة لأعمال البناء واللياسة.",
+    "full": "<p>طقم مالج من الفولاذ المطروق بمقابض مريحة لأعمال البناء واللياسة.</p><h3>أهم المزايا</h3><ul><li>مالج بناء وتعبئة وتشطيب</li><li>فولاذ كربوني مطروق</li><li>مقابض مريحة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "مالج بناء وتعبئة وتشطيب",
+     "فولاذ كربوني مطروق",
+     "مقابض مريحة"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-314",
+   "image": "images/ce-314.png",
+   "price": 31,
+   "oldPrice": 0,
+   "weight": 3.5,
+   "stock": 100,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 13,
+   "tags": [
+    "toolbox",
+    "storage"
+   ],
+   "keywords": "صندوق عدة شنطة عدة",
+   "en": {
+    "name": "Heavy-Duty Tool Box 24\"",
+    "short": "Impact-resistant tool box with removable tray and metal latches.",
+    "full": "<p>Impact-resistant tool box with removable tray and metal latches.</p><h3>Key features</h3><ul><li>24 inch (60 cm)</li><li>Removable tray</li><li>Metal latches and carry handle</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "24 inch (60 cm)",
+     "Removable tray",
+     "Metal latches and carry handle"
+    ]
+   },
+   "ar": {
+    "name": "صندوق عدة شديد التحمل 24 بوصة",
+    "short": "صندوق عدة مقاوم للصدمات مع صينية قابلة للإزالة وأقفال معدنية.",
+    "full": "<p>صندوق عدة مقاوم للصدمات مع صينية قابلة للإزالة وأقفال معدنية.</p><h3>أهم المزايا</h3><ul><li>24 بوصة (60 سم)</li><li>صينية قابلة للإزالة</li><li>أقفال معدنية ومقبض حمل</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "24 بوصة (60 سم)",
+     "صينية قابلة للإزالة",
+     "أقفال معدنية ومقبض حمل"
+    ]
+   }
+  },
+  {
+   "category": 2,
+   "sku": "CE-315",
+   "image": "images/ce-315.png",
+   "price": 145,
+   "oldPrice": 169,
+   "weight": 6.8,
+   "stock": 40,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 14,
+   "tags": [
+    "welding",
+    "welder",
+    "inverter"
+   ],
+   "keywords": "ماكينة لحام لحام انفرتر",
+   "en": {
+    "name": "Inverter Welding Machine 200 A",
+    "short": "Portable IGBT inverter welder for electrodes 1.6–4.0 mm with accessories.",
+    "full": "<p>Portable IGBT inverter welder for electrodes 1.6–4.0 mm with accessories.</p><h3>Key features</h3><ul><li>200 A, MMA / ARC</li><li>Anti-stick and overheat protection</li><li>Includes cables and mask</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "200 A, MMA / ARC",
+     "Anti-stick and overheat protection",
+     "Includes cables and mask"
+    ]
+   },
+   "ar": {
+    "name": "ماكينة لحام إنفرتر 200 أمبير",
+    "short": "ماكينة لحام إنفرتر IGBT محمولة للأقطاب من 1.6 إلى 4.0 ملم مع الملحقات.",
+    "full": "<p>ماكينة لحام إنفرتر IGBT محمولة للأقطاب من 1.6 إلى 4.0 ملم مع الملحقات.</p><h3>أهم المزايا</h3><ul><li>200 أمبير، لحام أقطاب</li><li>حماية من الالتصاق والسخونة</li><li>تشمل الكوابل والقناع</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "200 أمبير، لحام أقطاب",
+     "حماية من الالتصاق والسخونة",
+     "تشمل الكوابل والقناع"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-401",
+   "image": "images/pf-401.png",
+   "price": 58,
+   "oldPrice": 0,
+   "weight": 24,
+   "stock": 220,
+   "showOnHomepage": true,
+   "markAsNew": false,
+   "order": 0,
+   "tags": [
+    "paint",
+    "interior",
+    "white"
+   ],
+   "keywords": "دهان بويه طلاء داخلي ابيض",
+   "en": {
+    "name": "Interior Emulsion Paint – White 18 L",
+    "short": "Washable matt emulsion with excellent coverage for walls and ceilings.",
+    "full": "<p>Washable matt emulsion with excellent coverage for walls and ceilings.</p><h3>Key features</h3><ul><li>Matt finish, washable</li><li>Coverage ≈ 12 m²/L per coat</li><li>Low odour, low VOC</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Matt finish, washable",
+     "Coverage ≈ 12 m²/L per coat",
+     "Low odour, low VOC"
+    ]
+   },
+   "ar": {
+    "name": "دهان داخلي مائي – أبيض 18 لتر",
+    "short": "دهان مائي مطفي قابل للغسل بتغطية ممتازة للجدران والأسقف.",
+    "full": "<p>دهان مائي مطفي قابل للغسل بتغطية ممتازة للجدران والأسقف.</p><h3>أهم المزايا</h3><ul><li>تشطيب مطفي قابل للغسل</li><li>تغطية ≈ 12 م²/لتر للطبقة</li><li>رائحة خفيفة ومركبات عضوية منخفضة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "تشطيب مطفي قابل للغسل",
+     "تغطية ≈ 12 م²/لتر للطبقة",
+     "رائحة خفيفة ومركبات عضوية منخفضة"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-402",
+   "image": "images/pf-402.png",
+   "price": 74,
+   "oldPrice": 85,
+   "weight": 25,
+   "stock": 140,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 1,
+   "tags": [
+    "paint",
+    "exterior",
+    "weatherproof"
+   ],
+   "keywords": "دهان خارجي بويه طلاء خارجي",
+   "en": {
+    "name": "Exterior Weatherproof Paint – Sand 18 L",
+    "short": "Acrylic exterior paint with UV protection, resists rain, dust and algae.",
+    "full": "<p>Acrylic exterior paint with UV protection, resists rain, dust and algae.</p><h3>Key features</h3><ul><li>10-year weather protection</li><li>UV and algae resistant</li><li>Breathable finish</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "10-year weather protection",
+     "UV and algae resistant",
+     "Breathable finish"
+    ]
+   },
+   "ar": {
+    "name": "دهان خارجي مقاوم للعوامل الجوية – رملي 18 لتر",
+    "short": "دهان أكريليك خارجي بحماية من الأشعة فوق البنفسجية ومقاوم للمطر والغبار والطحالب.",
+    "full": "<p>دهان أكريليك خارجي بحماية من الأشعة فوق البنفسجية ومقاوم للمطر والغبار والطحالب.</p><h3>أهم المزايا</h3><ul><li>حماية جوية 10 سنوات</li><li>مقاوم للأشعة فوق البنفسجية والطحالب</li><li>تشطيب يسمح بتنفس الجدار</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "حماية جوية 10 سنوات",
+     "مقاوم للأشعة فوق البنفسجية والطحالب",
+     "تشطيب يسمح بتنفس الجدار"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-403",
+   "image": "images/pf-403.png",
+   "price": 32,
+   "oldPrice": 0,
+   "weight": 13,
+   "stock": 180,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 2,
+   "tags": [
+    "primer",
+    "sealer"
+   ],
+   "keywords": "برايمر اساس مثبت سيلر",
+   "en": {
+    "name": "Wall Primer Sealer 10 L",
+    "short": "Water-based primer that seals porous surfaces and improves paint adhesion.",
+    "full": "<p>Water-based primer that seals porous surfaces and improves paint adhesion.</p><h3>Key features</h3><ul><li>Seals plaster and concrete</li><li>Fast drying (2 h)</li><li>Reduces paint consumption</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Seals plaster and concrete",
+     "Fast drying (2 h)",
+     "Reduces paint consumption"
+    ]
+   },
+   "ar": {
+    "name": "برايمر (أساس) مثبّت للجدران 10 لتر",
+    "short": "برايمر مائي يسدّ مسام الأسطح ويحسّن التصاق الدهان.",
+    "full": "<p>برايمر مائي يسدّ مسام الأسطح ويحسّن التصاق الدهان.</p><h3>أهم المزايا</h3><ul><li>يسدّ مسام اللياسة والخرسانة</li><li>جفاف سريع (ساعتان)</li><li>يقلل استهلاك الدهان</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "يسدّ مسام اللياسة والخرسانة",
+     "جفاف سريع (ساعتان)",
+     "يقلل استهلاك الدهان"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-404",
+   "image": "images/pf-404.png",
+   "price": 29,
+   "oldPrice": 0,
+   "weight": 5,
+   "stock": 150,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 3,
+   "tags": [
+    "varnish",
+    "wood"
+   ],
+   "keywords": "ورنيش فرنيش خشب وارنيش",
+   "en": {
+    "name": "Wood Varnish – Satin Walnut 4 L",
+    "short": "Protective satin varnish that enhances wood grain for doors and furniture.",
+    "full": "<p>Protective satin varnish that enhances wood grain for doors and furniture.</p><h3>Key features</h3><ul><li>Satin walnut shade</li><li>UV and moisture protection</li><li>Indoor and outdoor wood</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Satin walnut shade",
+     "UV and moisture protection",
+     "Indoor and outdoor wood"
+    ]
+   },
+   "ar": {
+    "name": "ورنيش خشب نصف لامع – جوزي 4 لتر",
+    "short": "ورنيش حماية نصف لامع يبرز عروق الخشب للأبواب والأثاث.",
+    "full": "<p>ورنيش حماية نصف لامع يبرز عروق الخشب للأبواب والأثاث.</p><h3>أهم المزايا</h3><ul><li>لون جوزي نصف لامع</li><li>حماية من الأشعة والرطوبة</li><li>للخشب الداخلي والخارجي</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "لون جوزي نصف لامع",
+     "حماية من الأشعة والرطوبة",
+     "للخشب الداخلي والخارجي"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-405",
+   "image": "images/pf-405.png",
+   "price": 27,
+   "oldPrice": 0,
+   "weight": 5,
+   "stock": 160,
+   "showOnHomepage": false,
+   "markAsNew": true,
+   "order": 4,
+   "tags": [
+    "enamel",
+    "metal",
+    "anti-rust"
+   ],
+   "keywords": "دهان زيتي معادن حديد صدأ",
+   "en": {
+    "name": "Metal Enamel Paint – Gloss Blue 4 L",
+    "short": "Anti-rust gloss enamel for doors, gates, railings and steel structures.",
+    "full": "<p>Anti-rust gloss enamel for doors, gates, railings and steel structures.</p><h3>Key features</h3><ul><li>Anti-rust protection</li><li>High-gloss finish</li><li>Direct-to-metal</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Anti-rust protection",
+     "High-gloss finish",
+     "Direct-to-metal"
+    ]
+   },
+   "ar": {
+    "name": "دهان زيتي للمعادن – أزرق لامع 4 لتر",
+    "short": "دهان زيتي لامع مضاد للصدأ للأبواب والبوابات والدرابزين والهياكل الفولاذية.",
+    "full": "<p>دهان زيتي لامع مضاد للصدأ للأبواب والبوابات والدرابزين والهياكل الفولاذية.</p><h3>أهم المزايا</h3><ul><li>حماية من الصدأ</li><li>تشطيب شديد اللمعان</li><li>يُدهن مباشرة على المعدن</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "حماية من الصدأ",
+     "تشطيب شديد اللمعان",
+     "يُدهن مباشرة على المعدن"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-406",
+   "image": "images/pf-406.png",
+   "price": 49,
+   "oldPrice": 59,
+   "weight": 5.2,
+   "stock": 90,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 5,
+   "tags": [
+    "epoxy",
+    "floor"
+   ],
+   "keywords": "ايبوكسي دهان ارضيات كراج",
+   "en": {
+    "name": "Epoxy Floor Paint – Teal 5 kg Set",
+    "short": "Two-component epoxy coating for garages, workshops and warehouse floors.",
+    "full": "<p>Two-component epoxy coating for garages, workshops and warehouse floors.</p><h3>Key features</h3><ul><li>Two-pack (resin + hardener)</li><li>Abrasion and chemical resistant</li><li>Covers ≈ 8 m²</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Two-pack (resin + hardener)",
+     "Abrasion and chemical resistant",
+     "Covers ≈ 8 m²"
+    ]
+   },
+   "ar": {
+    "name": "دهان إيبوكسي للأرضيات – أخضر مزرق طقم 5 كغ",
+    "short": "طلاء إيبوكسي ثنائي المكوّنات لأرضيات الكراجات والورش والمستودعات.",
+    "full": "<p>طلاء إيبوكسي ثنائي المكوّنات لأرضيات الكراجات والورش والمستودعات.</p><h3>أهم المزايا</h3><ul><li>مكوّنان (راتنج + مصلّب)</li><li>مقاوم للتآكل والمواد الكيميائية</li><li>يغطي ≈ 8 م²</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "مكوّنان (راتنج + مصلّب)",
+     "مقاوم للتآكل والمواد الكيميائية",
+     "يغطي ≈ 8 م²"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-407",
+   "image": "images/pf-407.png",
+   "price": 22,
+   "oldPrice": 0,
+   "weight": 1.6,
+   "stock": 240,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 6,
+   "tags": [
+    "spray",
+    "paint"
+   ],
+   "keywords": "بخاخ سبراي دهان رش",
+   "en": {
+    "name": "Spray Paint 400 ml – 6-Pack (Assorted)",
+    "short": "Fast-drying acrylic spray paint for metal, wood, plastic and masonry.",
+    "full": "<p>Fast-drying acrylic spray paint for metal, wood, plastic and masonry.</p><h3>Key features</h3><ul><li>6 × 400 ml cans</li><li>Dries in 15 minutes</li><li>Even spray pattern</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "6 × 400 ml cans",
+     "Dries in 15 minutes",
+     "Even spray pattern"
+    ]
+   },
+   "ar": {
+    "name": "بخاخ دهان 400 مل – 6 علب (ألوان متنوعة)",
+    "short": "بخاخ دهان أكريليك سريع الجفاف للمعدن والخشب والبلاستيك والجدران.",
+    "full": "<p>بخاخ دهان أكريليك سريع الجفاف للمعدن والخشب والبلاستيك والجدران.</p><h3>أهم المزايا</h3><ul><li>6 علب × 400 مل</li><li>يجف خلال 15 دقيقة</li><li>رذاذ منتظم</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "6 علب × 400 مل",
+     "يجف خلال 15 دقيقة",
+     "رذاذ منتظم"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-408",
+   "image": "images/pf-408.png",
+   "price": 5.5,
+   "oldPrice": 0,
+   "weight": 0.4,
+   "stock": 600,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 7,
+   "tags": [
+    "roller",
+    "painting tools"
+   ],
+   "keywords": "رول دهان فرشاة رول",
+   "en": {
+    "name": "Paint Roller 23 cm with Frame",
+    "short": "Medium-pile roller sleeve on a sturdy steel frame for smooth, even coats.",
+    "full": "<p>Medium-pile roller sleeve on a sturdy steel frame for smooth, even coats.</p><h3>Key features</h3><ul><li>Width 23 cm</li><li>Medium pile for walls</li><li>Fits extension poles</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Width 23 cm",
+     "Medium pile for walls",
+     "Fits extension poles"
+    ]
+   },
+   "ar": {
+    "name": "رول دهان 23 سم مع هيكل",
+    "short": "رول متوسط الوبر على هيكل فولاذي متين لطبقات ناعمة ومتساوية.",
+    "full": "<p>رول متوسط الوبر على هيكل فولاذي متين لطبقات ناعمة ومتساوية.</p><h3>أهم المزايا</h3><ul><li>العرض 23 سم</li><li>وبر متوسط للجدران</li><li>يناسب عصا التمديد</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "العرض 23 سم",
+     "وبر متوسط للجدران",
+     "يناسب عصا التمديد"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-409",
+   "image": "images/pf-409.png",
+   "price": 13,
+   "oldPrice": 0,
+   "weight": 0.7,
+   "stock": 340,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 8,
+   "tags": [
+    "brush",
+    "painting tools"
+   ],
+   "keywords": "فرشاة فرش دهان طقم",
+   "en": {
+    "name": "Professional Paint Brush Set – 5 Pieces",
+    "short": "Set of 5 angled and flat brushes with stay-set bristles and wooden handles.",
+    "full": "<p>Set of 5 angled and flat brushes with stay-set bristles and wooden handles.</p><h3>Key features</h3><ul><li>Sizes 1\" to 4\"</li><li>Hard-wearing bristles</li><li>Hardwood handles</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Sizes 1\" to 4\"",
+     "Hard-wearing bristles",
+     "Hardwood handles"
+    ]
+   },
+   "ar": {
+    "name": "طقم فرش دهان احترافي – 5 قطع",
+    "short": "طقم 5 فرش مسطحة ومائلة بشعيرات متينة ومقابض خشبية.",
+    "full": "<p>طقم 5 فرش مسطحة ومائلة بشعيرات متينة ومقابض خشبية.</p><h3>أهم المزايا</h3><ul><li>المقاسات من 1 إلى 4 بوصة</li><li>شعيرات متينة</li><li>مقابض خشب صلب</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "المقاسات من 1 إلى 4 بوصة",
+     "شعيرات متينة",
+     "مقابض خشب صلب"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-410",
+   "image": "images/pf-410.png",
+   "price": 9,
+   "oldPrice": 0,
+   "weight": 0.8,
+   "stock": 280,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 9,
+   "tags": [
+    "tray",
+    "roller"
+   ],
+   "keywords": "صينية دهان رول طقم",
+   "en": {
+    "name": "Paint Tray & Roller Kit",
+    "short": "Deep-well paint tray with 23 cm roller – ideal for painting walls and ceilings.",
+    "full": "<p>Deep-well paint tray with 23 cm roller – ideal for painting walls and ceilings.</p><h3>Key features</h3><ul><li>Deep reservoir tray</li><li>Roller included</li><li>Easy to clean</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Deep reservoir tray",
+     "Roller included",
+     "Easy to clean"
+    ]
+   },
+   "ar": {
+    "name": "طقم صينية دهان مع رول",
+    "short": "صينية دهان عميقة مع رول 23 سم – مثالية لدهان الجدران والأسقف.",
+    "full": "<p>صينية دهان عميقة مع رول 23 سم – مثالية لدهان الجدران والأسقف.</p><h3>أهم المزايا</h3><ul><li>حوض عميق للدهان</li><li>الرول مرفق</li><li>سهلة التنظيف</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "حوض عميق للدهان",
+     "الرول مرفق",
+     "سهلة التنظيف"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-411",
+   "image": "images/pf-411.png",
+   "price": 14,
+   "oldPrice": 0,
+   "weight": 0.9,
+   "stock": 190,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 10,
+   "tags": [
+    "pole",
+    "extension",
+    "painting tools"
+   ],
+   "keywords": "عصا تمديد عصاية رول سقف",
+   "en": {
+    "name": "Telescopic Extension Pole 1.2–3 m",
+    "short": "Lightweight telescopic pole for painting ceilings and high walls without a ladder.",
+    "full": "<p>Lightweight telescopic pole for painting ceilings and high walls without a ladder.</p><h3>Key features</h3><ul><li>Extends 1.2 to 3 m</li><li>Lock-in-place twist mechanism</li><li>Universal threaded tip</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Extends 1.2 to 3 m",
+     "Lock-in-place twist mechanism",
+     "Universal threaded tip"
+    ]
+   },
+   "ar": {
+    "name": "عصا تمديد تلسكوبية 1.2 – 3 م",
+    "short": "عصا تلسكوبية خفيفة لدهان الأسقف والجدران العالية دون الحاجة لسلم.",
+    "full": "<p>عصا تلسكوبية خفيفة لدهان الأسقف والجدران العالية دون الحاجة لسلم.</p><h3>أهم المزايا</h3><ul><li>تمتد من 1.2 إلى 3 م</li><li>قفل بالدوران</li><li>رأس لولبي عالمي</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "تمتد من 1.2 إلى 3 م",
+     "قفل بالدوران",
+     "رأس لولبي عالمي"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-412",
+   "image": "images/pf-412.png",
+   "price": 8.5,
+   "oldPrice": 0,
+   "weight": 0.7,
+   "stock": 450,
+   "showOnHomepage": false,
+   "markAsNew": true,
+   "order": 11,
+   "tags": [
+    "tape",
+    "masking"
+   ],
+   "keywords": "شريط لاصق ورقي ماسكنج",
+   "en": {
+    "name": "Masking Tape 48 mm – 6 Rolls",
+    "short": "Clean-release painter's masking tape for sharp lines and no residue.",
+    "full": "<p>Clean-release painter's masking tape for sharp lines and no residue.</p><h3>Key features</h3><ul><li>48 mm × 50 m per roll</li><li>Clean removal up to 7 days</li><li>6 rolls per pack</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "48 mm × 50 m per roll",
+     "Clean removal up to 7 days",
+     "6 rolls per pack"
+    ]
+   },
+   "ar": {
+    "name": "شريط لاصق ورقي 48 ملم – 6 لفات",
+    "short": "شريط ورقي لاصق للدهانين يعطي خطوطًا حادة ويُزال دون أثر.",
+    "full": "<p>شريط ورقي لاصق للدهانين يعطي خطوطًا حادة ويُزال دون أثر.</p><h3>أهم المزايا</h3><ul><li>48 ملم × 50 م للفة</li><li>إزالة نظيفة حتى 7 أيام</li><li>6 لفات في العبوة</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "48 ملم × 50 م للفة",
+     "إزالة نظيفة حتى 7 أيام",
+     "6 لفات في العبوة"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-413",
+   "image": "images/pf-413.png",
+   "price": 10,
+   "oldPrice": 0,
+   "weight": 0.6,
+   "stock": 260,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 12,
+   "tags": [
+    "putty",
+    "knife",
+    "scraper"
+   ],
+   "keywords": "سكين معجون سكينه سبتولا",
+   "en": {
+    "name": "Putty Knife Set – 4 Pieces",
+    "short": "Flexible stainless-steel putty knives for filling, scraping and skimming walls.",
+    "full": "<p>Flexible stainless-steel putty knives for filling, scraping and skimming walls.</p><h3>Key features</h3><ul><li>Widths 4, 6, 8 and 10 cm</li><li>Stainless steel blade</li><li>Non-slip handle</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Widths 4, 6, 8 and 10 cm",
+     "Stainless steel blade",
+     "Non-slip handle"
+    ]
+   },
+   "ar": {
+    "name": "طقم سكاكين معجون – 4 قطع",
+    "short": "سكاكين معجون مرنة من الفولاذ المقاوم للصدأ لتعبئة وكشط وتسوية الجدران.",
+    "full": "<p>سكاكين معجون مرنة من الفولاذ المقاوم للصدأ لتعبئة وكشط وتسوية الجدران.</p><h3>أهم المزايا</h3><ul><li>العرض 4 و6 و8 و10 سم</li><li>نصل فولاذ مقاوم للصدأ</li><li>مقبض مانع للانزلاق</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "العرض 4 و6 و8 و10 سم",
+     "نصل فولاذ مقاوم للصدأ",
+     "مقبض مانع للانزلاق"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-414",
+   "image": "images/pf-414.png",
+   "price": 11,
+   "oldPrice": 0,
+   "weight": 0.5,
+   "stock": 520,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 13,
+   "tags": [
+    "sandpaper",
+    "sanding"
+   ],
+   "keywords": "ورق صنفرة صنفرة زجاج",
+   "en": {
+    "name": "Sandpaper Assorted Pack – 30 Sheets",
+    "short": "Assorted grit sandpaper sheets (60–240) for wood, metal and wall preparation.",
+    "full": "<p>Assorted grit sandpaper sheets (60–240) for wood, metal and wall preparation.</p><h3>Key features</h3><ul><li>Grits 60 / 120 / 180 / 240</li><li>30 sheets 23×28 cm</li><li>Tear-resistant backing</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "Grits 60 / 120 / 180 / 240",
+     "30 sheets 23×28 cm",
+     "Tear-resistant backing"
+    ]
+   },
+   "ar": {
+    "name": "ورق صنفرة متنوع – 30 ورقة",
+    "short": "أوراق صنفرة بدرجات خشونة متنوعة (60–240) لتجهيز الخشب والمعدن والجدران.",
+    "full": "<p>أوراق صنفرة بدرجات خشونة متنوعة (60–240) لتجهيز الخشب والمعدن والجدران.</p><h3>أهم المزايا</h3><ul><li>الدرجات 60 / 120 / 180 / 240</li><li>30 ورقة 23×28 سم</li><li>خلفية مقاومة للتمزق</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "الدرجات 60 / 120 / 180 / 240",
+     "30 ورقة 23×28 سم",
+     "خلفية مقاومة للتمزق"
+    ]
+   }
+  },
+  {
+   "category": 3,
+   "sku": "PF-415",
+   "image": "images/pf-415.png",
+   "price": 4.9,
+   "oldPrice": 0,
+   "weight": 0.4,
+   "stock": 800,
+   "showOnHomepage": false,
+   "markAsNew": false,
+   "order": 14,
+   "tags": [
+    "drop cloth",
+    "cover"
+   ],
+   "keywords": "غطاء بلاستيك نايلون حماية",
+   "en": {
+    "name": "Plastic Drop Cloth 4 × 5 m",
+    "short": "Protective plastic sheeting to cover floors and furniture while painting.",
+    "full": "<p>Protective plastic sheeting to cover floors and furniture while painting.</p><h3>Key features</h3><ul><li>4 × 5 m sheet</li><li>Waterproof, tear-resistant</li><li>Reusable</li></ul><p>Available for pickup or delivery across the region. Bulk and contractor pricing on request – ask our BuildMart assistant for help choosing the right quantity.</p>",
+    "features": [
+     "4 × 5 m sheet",
+     "Waterproof, tear-resistant",
+     "Reusable"
+    ]
+   },
+   "ar": {
+    "name": "غطاء بلاستيك للحماية 4 × 5 م",
+    "short": "غطاء بلاستيكي واقٍ لتغطية الأرضيات والأثاث أثناء الدهان.",
+    "full": "<p>غطاء بلاستيكي واقٍ لتغطية الأرضيات والأثاث أثناء الدهان.</p><h3>أهم المزايا</h3><ul><li>مقاس 4 × 5 م</li><li>مقاوم للماء والتمزق</li><li>قابل لإعادة الاستخدام</li></ul><p>متوفر للاستلام أو التوصيل. أسعار خاصة للكميات والمقاولين عند الطلب – اسأل مساعد BuildMart الذكي ليساعدك في اختيار الكمية المناسبة.</p>",
+    "features": [
+     "مقاس 4 × 5 م",
+     "مقاوم للماء والتمزق",
+     "قابل لإعادة الاستخدام"
+    ]
+   }
+  }
+ ]
+}

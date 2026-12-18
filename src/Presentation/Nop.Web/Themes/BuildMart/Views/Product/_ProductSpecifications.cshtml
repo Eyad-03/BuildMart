@@ -1,0 +1,137 @@
+@model ProductSpecificationModel
+
+@using Nop.Core
+@using Nop.Core.Domain.Catalog
+@using Nop.Services.Localization
+@inject IWorkContext workContext
+@inject ILocalizationService localizationService
+
+@*Torque: copy of the nopCommerce 5.00 default view, split in two blocks:
+  1. "Fitment & compatibility": specification attribute groups whose name is listed in the theme resource
+     Themes.Torque.Fitment.GroupNames (default "Fitment;Compatibility;Vehicle fitment;Fits", case-insensitive).
+     Each attribute of such a group is one vehicle row (attribute name = vehicle, e.g. "Hatchback 2015-2020"),
+     its values are shown as chips (engines, years, positions).
+  2. "Technical data": every other group, as the default specification table (title Themes.Torque.Product.TechnicalData).*@
+@{
+    var torqueLanguageId = (await workContext.GetWorkingLanguageAsync()).Id;
+    var torqueFitmentNames = (await localizationService.GetResourceAsync("Themes.Torque.Fitment.GroupNames", torqueLanguageId, false, "Fitment;Compatibility;Vehicle fitment;Fits"))
+        .Split(new[] { ';', ',' }, StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+    bool IsFitment(ProductSpecificationAttributeGroupModel group) =>
+        group.Id > 0 && torqueFitmentNames.Contains(group.Name?.Trim(), StringComparer.InvariantCultureIgnoreCase);
+
+    var fitmentGroups = Model.Groups.Where(g => g.Attributes.Count > 0 && IsFitment(g)).ToList();
+    var specGroups = Model.Groups.Where(g => g.Attributes.Count > 0 && !IsFitment(g)).ToList();
+
+    var torqueFitmentTitle = await localizationService.GetResourceAsync("Themes.Torque.Fitment.Title", torqueLanguageId, false, "Fitment & compatibility");
+    var torqueFitmentHint = await localizationService.GetResourceAsync("Themes.Torque.Fitment.Hint", torqueLanguageId, false, "Check your vehicle against the list below. Not sure? Compare the OEM number or ask our parts experts.");
+    var torqueFitmentVehicle = await localizationService.GetResourceAsync("Themes.Torque.Fitment.Vehicle", torqueLanguageId, false, "Vehicle");
+    var torqueFitmentFits = await localizationService.GetResourceAsync("Themes.Torque.Fitment.Fits", torqueLanguageId, false, "Fits");
+    var torqueSpecsTitle = await localizationService.GetResourceAsync("Themes.Torque.Product.TechnicalData", torqueLanguageId, false, "Technical data");
+}
+@if (fitmentGroups.Count > 0)
+{
+    <div class="torque-fitment" id="torque-fitment">
+        <h2 class="title">@torqueFitmentTitle</h2>
+        <p class="torque-fitment__hint">@torqueFitmentHint</p>
+        @foreach (var group in fitmentGroups)
+        {
+            <div class="torque-fitment__group">
+                @if (fitmentGroups.Count > 1)
+                {
+                    <h3 class="torque-fitment__group-name">@group.Name</h3>
+                }
+                <div class="table-wrapper">
+                    <table class="data-table torque-fitment__table">
+                        <thead>
+                            <tr>
+                                <th scope="col">@torqueFitmentVehicle</th>
+                                <th scope="col">@torqueFitmentFits</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var attr in group.Attributes)
+                            {
+                                <tr>
+                                    <td class="torque-fitment__vehicle">@attr.Name</td>
+                                    <td class="torque-fitment__values">
+                                        <ul class="torque-chips">
+                                            @foreach (var value in attr.Values)
+                                            {
+                                                <li>@Html.Raw(value.ValueRaw)</li>
+                                            }
+                                        </ul>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        }
+    </div>
+}
+@if (specGroups.Count > 0)
+{
+    <div class="product-specs-box">
+        <h2 class="title">
+            @torqueSpecsTitle
+        </h2>
+        <div class="table-wrapper">
+            <table class="data-table">
+                <thead>
+                    <tr class="hidden-row">
+                        <th width="25%"><span>@T("Products.Specs.AttributeName")</span></th>
+                        <th><span>@T("Products.Specs.AttributeValue")</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var group in specGroups)
+                    {
+                        @if (group.Id > 0)
+                        {
+                            <tr class="spec-header">
+                                <td class="spec-group-name" colspan="2">
+                                    @group.Name
+                                </td>
+                            </tr>
+                        }
+
+                        @for (int i = 0; i < group.Attributes.Count; i++)
+                        {
+                            var attr = group.Attributes[i];
+
+                            <tr @(i % 2 == 0 ? Html.Raw(" class=\"odd\"") : Html.Raw(" class=\"even\""))>
+                                <td class="spec-name">
+                                    @attr.Name
+                                </td>
+                                <td class="spec-value">
+                                    @for (int j = 0; j < attr.Values.Count; j++)
+                                    {
+                                        var value = attr.Values[j];
+
+                                        @if (!string.IsNullOrEmpty(value.ColorSquaresRgb) && (value.AttributeTypeId == (int)SpecificationAttributeType.Option))
+                                        {
+                                            <div class="attribute-squares color-squares attribute-squares-padding">
+                                                <span class="attribute-square-container" title="@Html.Raw(value.ValueRaw)">
+                                                    <span class="attribute-square" style="background-color: @(value.ColorSquaresRgb);">&nbsp;</span>
+                                                </span>
+                                            </div>
+                                        }
+                                        else
+                                        {
+                                            @Html.Raw(value.ValueRaw)
+                                            if (j != attr.Values.Count - 1)
+                                            {
+                                                <text>,&nbsp;</text>
+                                            }
+                                        }
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}

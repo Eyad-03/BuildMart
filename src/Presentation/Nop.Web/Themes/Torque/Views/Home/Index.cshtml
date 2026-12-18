@@ -1,0 +1,69 @@
+@using Nop.Services.Localization
+@using Nop.Core
+@inject ILocalizationService localizationService
+@inject IStoreContext storeContext
+@inject IWorkContext workContext
+
+@{
+    Layout = "_ColumnsOne";
+
+    var homepageTitle = await localizationService.GetLocalizedAsync(await storeContext.GetCurrentStoreAsync(), s => s.HomepageTitle);
+
+    //title
+    if (!string.IsNullOrEmpty(homepageTitle))
+    {
+        NopHtml.AddTitleParts(homepageTitle);
+    }
+
+    var homepageDescription = await localizationService.GetLocalizedAsync(await storeContext.GetCurrentStoreAsync(), s => s.HomepageDescription);
+
+    //meta
+    if (!string.IsNullOrEmpty(homepageDescription))
+    {
+        NopHtml.AddMetaDescriptionParts(homepageDescription);
+    }
+
+    //page class
+    NopHtml.AppendPageCssClassParts("html-home-page");
+
+    //Torque: section title of the home page categories (theme resource with an English default)
+    var torqueCategoriesTitle = await localizationService.GetResourceAsync("Themes.Torque.Home.Categories", (await workContext.GetWorkingLanguageAsync()).Id, false, "Shop by category");
+}
+<div class="page home-page">
+    <div class="page-body">
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageTop })
+        @*Torque: banner carousel zone (FoxNetSoft SliderManager or any slider widget)*@
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_home_hero" })
+        @*Torque: the "HomepageText" topic is the charcoal hero (hidden by CSS when the topic is empty or unpublished);
+          a picture in the topic body becomes the angled photo on the right*@
+        <div class="torque-intro">
+            @await Component.InvokeAsync(typeof(TopicBlockViewComponent), new { systemName = "HomepageText" })
+        </div>
+        @*Torque: finder row, raised over the hero. nopCommerce's own Year / Make / Model search (Filter levels, shown when
+          "Display on home page" is on), the zone for a vehicle finder plugin, and the companion plugin's part-number and
+          size finders. Hidden by CSS when empty.*@
+        <section class="torque-finders" id="torque-finders">
+            <div class="torque-finders__row">
+                @await Component.InvokeAsync(typeof(FilterLevelValueSearchViewComponent))
+                @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_vehicle_finder" })
+                @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_home_finders" })
+            </div>
+        </section>
+        @*Torque: USP strip zone (companion plugin FoxNetSoft.ThemeTorque)*@
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_home_usp" })
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageBeforeCategories })
+        <section class="torque-home-cats">
+            <h2 class="torque-section-title">@torqueCategoriesTitle</h2>
+            @await Component.InvokeAsync(typeof(HomepageCategoriesViewComponent))
+        </section>
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageBeforeProducts })
+        @await Component.InvokeAsync(typeof(HomepageProductsViewComponent))
+        @*Torque: promo tiles zone (companion plugin)*@
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_home_promo" })
+        @*Torque: brand logos zone (companion plugin: manufacturers with pictures)*@
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_home_brands" })
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageBeforeBestSellers })
+        @await Component.InvokeAsync(typeof(HomepageBestSellersViewComponent))
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageBottom })
+    </div>
+</div>

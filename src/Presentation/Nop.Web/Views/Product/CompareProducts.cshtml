@@ -1,0 +1,267 @@
+﻿@model CompareProductsModel
+
+@using Nop.Core.Domain.Catalog
+@using Nop.Core
+@inject IWorkContext workContext
+
+@{
+    Layout = "_ColumnsTwo";
+
+    //title
+    NopHtml.AddTitleParts(T("PageTitle.CompareProducts").Text);
+    //page class
+    NopHtml.AppendPageCssClassParts("html-compare-products-page");
+}
+@{
+    var columnWidth = "";
+    if (Model.Products.Count > 0)
+    {
+        columnWidth = Math.Round((decimal)(90M / Model.Products.Count), 0).ToString() + "%";
+    }
+
+    var uniqueGroupes = new List<ProductSpecificationAttributeGroupModel>();
+    foreach (var group in Model.Products.SelectMany(p => p.ProductSpecificationModel.Groups))
+    {
+        if (!uniqueGroupes.Any(g => g.Id == group.Id))
+            uniqueGroupes.Add(group);
+    }
+}
+<div class="page compare-products-page">
+    <div class="page-title">
+        <h1>@T("Products.Compare.Title")</h1>
+    </div>
+    <div class="page-body">
+        @if (Model.Products.Count > 0)
+        {
+            <a href="#" onclick="setLocation('@Url.RouteUrl(NopRouteNames.Standard.CLEAR_COMPARE_LIST)')" class="clear-list">@T("Products.Compare.Clear")</a>
+            @if (Model.Products.Count > 1)
+            {
+                var aiRtl = (await workContext.GetWorkingLanguageAsync()).Rtl;
+                var aiUrl = Url.RouteUrl("Plugin.Misc.BuildMart.CompareRecommendation");
+                if (!string.IsNullOrEmpty(aiUrl))
+                {
+                    <style>
+                        .bm-compare-ai { margin: 0 0 20px; background: #fff; border: 1px solid #d5dae0; border-inline-start: 5px solid #ffc21a; padding: 16px 20px; }
+                        .bm-compare-ai h3 { margin: 0 0 8px; font-size: 18px; text-transform: uppercase; letter-spacing: .03em; }
+                        .bm-compare-ai h3 small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; text-transform: none; letter-spacing: 0; color: #6b7480; }
+                        .bm-compare-ai__body { line-height: 1.6; }
+                        .bm-compare-ai__body p { margin: 0 0 6px; }
+                        .bm-compare-ai__body ul { margin: 6px 0; padding-inline-start: 22px; }
+                        .bm-compare-ai__body .best { font-size: 17px; }
+                        .bm-compare-ai__body .notice { color: #6b7480; }
+                        .bm-compare-ai__body .error { color: #c8211b; }
+                        .bm-compare-ai__dots { display: inline-flex; gap: 5px; vertical-align: middle; }
+                        .bm-compare-ai__dots i { width: 8px; height: 8px; border-radius: 50%; background: #9aa3ad; animation: bmcai 1s infinite; }
+                        .bm-compare-ai__dots i:nth-child(2) { animation-delay: .15s; }
+                        .bm-compare-ai__dots i:nth-child(3) { animation-delay: .3s; }
+                        @@keyframes bmcai { 0%, 80%, 100% { transform: translateY(0); opacity: .5; } 40% { transform: translateY(-5px); opacity: 1; } }
+                    </style>
+                    <div class="bm-compare-ai" id="bm-compare-ai" dir="@(aiRtl ? "rtl" : "ltr")" data-url="@aiUrl">
+                        <h3>@(aiRtl ? "توصية الذكاء الاصطناعي" : "AI recommendation")<small>@(aiRtl ? "أي منتج هو الأفضل؟ مبني على بيانات المنتجات في المتجر – قد يخطئ أحيانًا." : "Which one is the best choice? Based on the store's product data – it can make mistakes.")</small></h3>
+                        <div class="bm-compare-ai__body" id="bm-compare-ai-body" aria-live="polite">
+                            <span class="bm-compare-ai__dots"><i></i><i></i><i></i></span>
+                        </div>
+                    </div>
+                    <script asp-location="Footer">
+                        (function () {
+                            var box = document.getElementById('bm-compare-ai');
+                            var body = document.getElementById('bm-compare-ai-body');
+                            if (!box || !body) return;
+
+                            function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+                            function render(text) {
+                                var html = '', list = false, first = true;
+                                text.split('\n').forEach(function (raw) {
+                                    var line = esc(raw.trim()).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+                                    if (!line) return;
+                                    if (/^[-*]\s+/.test(line)) {
+                                        if (!list) { html += '<ul>'; list = true; }
+                                        html += '<li>' + line.replace(/^[-*]\s+/, '') + '</li>';
+                                    } else {
+                                        if (list) { html += '</ul>'; list = false; }
+                                        html += '<p' + (first ? ' class="best"' : '') + '>' + line + '</p>';
+                                        first = false;
+                                    }
+                                });
+                                if (list) html += '</ul>';
+                                body.innerHTML = html;
+                            }
+                            function show(cls, text) { body.innerHTML = '<p class="' + cls + '"></p>'; body.firstChild.textContent = text; }
+
+                            var answer = '';
+                            fetch(box.getAttribute('data-url'), { method: 'POST', credentials: 'same-origin' })
+                                .then(function (response) {
+                                    var reader = response.body.getReader(), decoder = new TextDecoder(), buffer = '';
+                                    function pump() {
+                                        return reader.read().then(function (r) {
+                                            if (r.done) return;
+                                            buffer += decoder.decode(r.value, { stream: true });
+                                            var lines = buffer.split('\n'); buffer = lines.pop();
+                                            lines.forEach(function (l) {
+                                                if (!l) return;
+                                                var m = JSON.parse(l);
+                                                if (m.d) { answer += m.d; render(answer); }
+                                                else if (m.notice) show('notice', m.notice);
+                                                else if (m.error) show('error', m.error);
+                                            });
+                                            return pump();
+                                        });
+                                    }
+                                    return pump();
+                                })
+                                .catch(function () { show('error', '@(aiRtl ? "تعذّر تحميل التوصية." : "Could not load the recommendation.")'); });
+                        })();
+                    </script>
+                }
+            }
+            <div class="table-wrapper">
+                <table class="compare-products-table">
+                    <tbody>
+                        <tr class="remove-product">
+                            <td class="empty">&nbsp;</td>
+                            @foreach (var product in Model.Products)
+                            {
+                                <td style="width: @columnWidth;">
+                                    <button type="button" class="button-2 remove-button" onclick="setLocation('@Url.RouteUrl(NopRouteNames.Standard.REMOVE_PRODUCT_FROM_COMPARE_LIST, new { productId = product.Id })')">@T("Common.Remove")</button>
+                                </td>
+                            }
+                        </tr>
+                        <tr class="product-picture">
+                            <td class="empty">&nbsp;</td>
+                            @foreach (var product in Model.Products)
+                            {
+                                var picture = product.PictureModels.FirstOrDefault();
+                                <td style="width: @columnWidth;">
+                                    <a class="picture" href="@(await NopUrl.RouteGenericUrlAsync<Product>(new { SeName = product.SeName }))"><img alt="@picture?.AlternateText" src="@picture?.ImageUrl" title="@picture?.Title" /></a>
+                                </td>
+                            }
+                        </tr>
+                        <tr class="product-name">
+                            <td>
+                                <label>@T("Products.Compare.Name")</label>
+                            </td>
+                            @foreach (var product in Model.Products)
+                            {
+                                <td style="width: @columnWidth;">
+                                    <a href="@(await NopUrl.RouteGenericUrlAsync<Product>(new { SeName = product.SeName }))">@product.Name</a>
+                                </td>
+                            }
+                        </tr>
+                        <tr class="product-price">
+                            <td>
+                                <label>@T("Products.Compare.Price")</label>
+                            </td>
+                            @foreach (var product in Model.Products)
+                            {
+                                <td style="width: @columnWidth;">
+                                    @product.ProductPrice.Price
+                                </td>
+                            }
+                        </tr>
+                        @if (Model.IncludeShortDescriptionInCompareProducts)
+                        {
+                            <tr class="short-description">
+                                <td>
+                                    <label>@T("Products.Compare.ShortDescription")</label>
+                                </td>
+                                @foreach (var product in Model.Products)
+                                {
+                                    <td style="width: @columnWidth;">
+                                        @Html.Raw(product.ShortDescription)
+                                    </td>
+                                }
+                            </tr>
+                        }
+                        @if (Model.IncludeFullDescriptionInCompareProducts)
+                        {
+                            <tr class="full-description">
+                                <td>
+                                    <label>@T("Products.Compare.FullDescription")</label>
+                                </td>
+                                @foreach (var product in Model.Products)
+                                {
+                                    <td style="width: @columnWidth;">
+                                        @Html.Raw(product.FullDescription)
+                                    </td>
+                                }
+                            </tr>
+                        }
+                        @foreach (var group in uniqueGroupes)
+                        {
+                            if (group.Attributes.Count > 0)
+                            {
+                                @if (group.Id > 0)
+                                {
+                                    <tr class="specification-group">
+                                        <td>
+                                            <label>@group.Name</label>
+                                        </td>
+                                    </tr>
+                                }
+
+                                var uniqueGroupAttributes = new List<ProductSpecificationAttributeModel>();
+                                foreach (var attribute in Model.Products.SelectMany(p => p.ProductSpecificationModel.Groups.Where(g => g.Id == group.Id).SelectMany(g => g.Attributes)))
+                                {
+                                    if (!uniqueGroupAttributes.Any(sa => sa.Id == attribute.Id))
+                                        uniqueGroupAttributes.Add(attribute);
+                                }
+                                @foreach (var specificationAttribute in uniqueGroupAttributes)
+                                {
+                                    <tr class="specification">
+                                        <td>
+                                            <label>@specificationAttribute.Name</label>
+                                        </td>
+                                        @foreach (var product in Model.Products)
+                                        {
+                                            var foundProductSpec = product.ProductSpecificationModel.Groups
+                                                .Where(g => g.Id == group.Id)
+                                                .SelectMany(g => g.Attributes)
+                                                .FirstOrDefault(sa => sa.Id == specificationAttribute.Id);
+
+                                            <td style="width: @columnWidth;">
+                                                @if (foundProductSpec != null)
+                                                {
+                                                    for (int i = 0; i < foundProductSpec.Values.Count; i++)
+                                                    {
+                                                        var value = foundProductSpec.Values[i];
+
+                                                        if (string.IsNullOrEmpty(value.ColorSquaresRgb))
+                                                        {
+                                                            @Html.Raw(value.ValueRaw)
+                                                            if (i != foundProductSpec.Values.Count - 1)
+                                                            {
+                                                                <text>,&nbsp;</text>
+                                                            }
+                                                        }
+                                                        else
+                                                        {
+                                                            <div class="attribute-squares color-squares attribute-squares-padding">
+                                                                <span class="attribute-square-container" title="@Html.Raw(value.ValueRaw)">
+                                                                    <span class="attribute-square" style="background-color: @(value.ColorSquaresRgb);">&nbsp;</span>
+                                                                </span>
+                                                            </div>
+                                                        }
+                                                    }
+                                                }
+                                                else
+                                                {
+                                                    <text>&nbsp;</text>
+                                                }
+                                            </td>
+                                        }
+                                    </tr>
+                                }
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        else
+        {
+            <div class="no-data">
+                @T("Products.Compare.NoItems")
+            </div>
+        }
+    </div>
+</div>

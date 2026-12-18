@@ -1,0 +1,90 @@
+﻿@using Nop.Services.Localization
+@using Nop.Core
+@inject ILocalizationService localizationService
+@inject IStoreContext storeContext
+@inject IWorkContext workContext
+
+@{
+    Layout = "_ColumnsOne";
+
+    var homepageTitle = await localizationService.GetLocalizedAsync(await storeContext.GetCurrentStoreAsync(), s => s.HomepageTitle);
+
+    //title
+    if (!string.IsNullOrEmpty(homepageTitle))
+    {
+        NopHtml.AddTitleParts(homepageTitle);
+    }
+
+    var homepageDescription = await localizationService.GetLocalizedAsync(await storeContext.GetCurrentStoreAsync(), s => s.HomepageDescription);
+
+    //meta
+    if (!string.IsNullOrEmpty(homepageDescription))
+    {
+        NopHtml.AddMetaDescriptionParts(homepageDescription);
+    }
+
+    //page class
+    NopHtml.AppendPageCssClassParts("html-home-page");
+
+    //Torque: section title of the home page categories (theme resource with an English default)
+    var torqueCategoriesTitle = await localizationService.GetResourceAsync("Themes.Torque.Home.Categories", (await workContext.GetWorkingLanguageAsync()).Id, false, "Shop by category");
+
+    //BuildMart: bilingual blocks
+    var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;
+    var usps = ar
+        ? new[] { (icon: "truck", title: "توصيل إلى موقعك", text: "شاحنات للمواد الثقيلة وتجهيز خلال 24 ساعة"), (icon: "shield", title: "معدات سلامة معتمدة", text: "خوذ وأحذية وقفازات بمعايير EN"), (icon: "tag", title: "أسعار المقاولين", text: "قسائم خصم على الطلبات والأقسام"), (icon: "headset", title: "مساعد ذكي 24/7", text: "اسأل BuildBot عن أي منتج") }
+        : new[] { (icon: "truck", title: "Delivered to site", text: "Trucks for heavy loads, prepared within 24 h"), (icon: "shield", title: "Certified safety gear", text: "Helmets, boots and gloves to EN standards"), (icon: "tag", title: "Contractor pricing", text: "Voucher codes on orders and categories"), (icon: "headset", title: "AI assistant 24/7", text: "Ask BuildBot about any product") };
+    var promoTitle = ar ? "عروض وقسائم" : "Offers & vouchers";
+    var tiles = ar
+        ? new[] { (href: "/building-materials", img: "promo-building-materials.png", title: "خصم 10% على أول طلب", text: "استخدم الكود WELCOME10 عند إتمام الطلب", cta: "تسوّق مواد البناء"), (href: "/protective-clothing", img: "promo-protective-clothing.png", title: "السلامة أولًا: خصم 15%", text: "الكود SAFETY15 على كل ملابس الحماية", cta: "شاهد معدات الحماية"), (href: "/paints-finishing", img: "promo-paints-finishing.png", title: "عرض الدهّانين: خصم 12%", text: "الكود PAINT12 على الدهانات والتشطيبات", cta: "تسوّق الدهانات") }
+        : new[] { (href: "/building-materials", img: "promo-building-materials.png", title: "10% off your first order", text: "Use code WELCOME10 at checkout", cta: "Shop building materials"), (href: "/protective-clothing", img: "promo-protective-clothing.png", title: "Safety first: 15% off", text: "Code SAFETY15 on all protective clothing", cta: "See safety gear"), (href: "/paints-finishing", img: "promo-paints-finishing.png", title: "Painter's deal: 12% off", text: "Code PAINT12 on paints & finishing", cta: "Shop paints") };
+}
+<div class="page home-page">
+    <div class="page-body">
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageTop })
+        @*Torque: banner carousel zone (FoxNetSoft SliderManager or any slider widget)*@
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_home_hero" })
+        @*Torque: the "HomepageText" topic is the charcoal hero (hidden by CSS when the topic is empty or unpublished);
+          a picture in the topic body becomes the angled photo on the right*@
+        <div class="torque-intro">
+            @await Component.InvokeAsync(typeof(TopicBlockViewComponent), new { systemName = "HomepageText" })
+        </div>
+        @*BuildMart: trust strip*@
+        <div class="torque-usp" style="--torque-usp-cols:4">
+            @foreach (var u in usps)
+            {
+                <div class="torque-usp__item">
+                    <span class="torque-usp__icon"><span class="torque-icon torque-icon--@u.icon" aria-hidden="true"></span></span>
+                    <span><span class="torque-usp__title">@u.title</span><span class="torque-usp__text">@u.text</span></span>
+                </div>
+            }
+        </div>
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageBeforeCategories })
+        <section class="torque-home-cats">
+            <h2 class="torque-section-title">@torqueCategoriesTitle</h2>
+            @await Component.InvokeAsync(typeof(HomepageCategoriesViewComponent))
+        </section>
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageBeforeProducts })
+        @await Component.InvokeAsync(typeof(HomepageProductsViewComponent))
+        @*BuildMart: voucher tiles*@
+        <section class="torque-home-promos">
+            <h2 class="torque-section-title">@promoTitle</h2>
+            <div class="torque-promo">
+                @foreach (var t in tiles)
+                {
+                    <a class="torque-promo__tile" href="@t.href">
+                        <img src="@Url.Content("~/Themes/BuildMart/Content/images/" + t.img)" alt="" loading="lazy" />
+                        <span class="torque-promo__body">
+                            <strong class="torque-promo__title">@t.title</strong>
+                            <span class="torque-promo__text">@t.text</span>
+                            <span class="torque-promo__link">@t.cta <span class="torque-icon torque-icon--arrow-right" aria-hidden="true"></span></span>
+                        </span>
+                    </a>
+                }
+            </div>
+        </section>
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageBeforeBestSellers })
+        @await Component.InvokeAsync(typeof(HomepageBestSellersViewComponent))
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HomepageBottom })
+    </div>
+</div>

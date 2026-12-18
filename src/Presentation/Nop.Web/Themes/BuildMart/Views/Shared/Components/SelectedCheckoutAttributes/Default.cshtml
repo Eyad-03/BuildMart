@@ -1,0 +1,3 @@
+﻿@model string
+@* No whitespace inside the div: without checkout attributes it stays :empty and the theme CSS hides it, so it does not take a row of its own in the cart button row on phones *@
+<div class="selected-checkout-attributes">@Html.Raw(Model)</div>

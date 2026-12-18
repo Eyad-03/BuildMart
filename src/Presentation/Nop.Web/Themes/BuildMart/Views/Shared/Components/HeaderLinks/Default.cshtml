@@ -1,0 +1,143 @@
+﻿@model HeaderLinksModel
+@using Nop.Core
+@using Nop.Core.Domain.Customers
+@using Nop.Core.Domain.FilterLevels
+@using Nop.Services.Helpers
+@using Nop.Services.Localization
+@inject IWebHelper webHelper
+@inject IWorkContext workContext
+@inject ILocalizationService localizationService
+@inject FilterLevelSettings filterLevelSettings
+
+@*Torque: icon buttons with labels and counters, a Garage button and the cart as a red block. Kept from the default
+  view: every ico-* class, #topcartlink, the .cart-qty / .wishlist-qty / .inbox-unread spans that AjaxCart updates,
+  both widget zones and both scripts. The counters render the number only; torque.js turns AjaxCart's "(n)" updates into "n".*@
+@{
+    var torqueLanguageId = (await workContext.GetWorkingLanguageAsync()).Id;
+    var torqueCartLabel = await localizationService.GetResourceAsync("Themes.Torque.Header.Cart", torqueLanguageId, false, "Cart");
+    var torqueGarageLabel = await localizationService.GetResourceAsync("Themes.Torque.Header.Garage", torqueLanguageId, false, "Garage");
+    //Torque: the native Year / Make / Model search of nopCommerce 5.00 (Filter levels) is the garage's data source;
+    //torque.js remembers the last vehicle searched in this browser and links back to its results
+    var torqueShowGarage = filterLevelSettings.FilterLevelEnabled;
+}
+<div class="header-links">
+    <ul>
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HeaderLinksBefore, additionalData = Model })
+        @if (Model.IsAuthenticated)
+        {
+            <li class="torque-hl torque-hl--account">
+                <a href="@Url.RouteUrl(NopRouteNames.General.CUSTOMER_INFO)" class="ico-account torque-hl__btn">
+                    <span class="torque-icon torque-icon--user" aria-hidden="true"></span>
+                    <span class="torque-hl__label">@T("Account.MyAccount")</span>@*@Model.CustomerName*@
+                </a>
+                <div class="torque-hl__menu">
+                    <a href="@Url.RouteUrl(NopRouteNames.Standard.LOGOUT)" class="ico-logout"><span class="torque-icon torque-icon--logout" aria-hidden="true"></span>@T("Account.Logout")</a>
+                </div>
+            </li>
+        }
+        else
+        {
+            var returnUrl = Context.Request.Query.TryGetValue("returnUrl", out var url) && !StringValues.IsNullOrEmpty(url)
+                ? url.ToString()
+                : webHelper.GetRawUrl(Context.Request);
+
+            <li class="torque-hl torque-hl--account">
+                <a href="@Url.RouteUrl(NopRouteNames.General.LOGIN, new { returnUrl })" class="ico-login torque-hl__btn">
+                    <span class="torque-icon torque-icon--user" aria-hidden="true"></span>
+                    <span class="torque-hl__label">@T("Account.Login")</span>
+                </a>
+                @if (Model.RegistrationType != UserRegistrationType.Disabled)
+                {
+                    <div class="torque-hl__menu">
+                        <a href="@Url.RouteUrl(NopRouteNames.Standard.REGISTER, new { returnUrl })" class="ico-register"><span class="torque-icon torque-icon--user" aria-hidden="true"></span>@T("Account.Register")</a>
+                    </div>
+                }
+            </li>
+        }
+        @if (Model.AllowPrivateMessages)
+        {
+            <li class="torque-hl torque-hl--inbox">
+                <a href="@Url.RouteUrl(NopRouteNames.Standard.PRIVATE_MESSAGES, new { tab = "" })" class="ico-inbox torque-hl__btn">
+                    <span class="torque-icon torque-icon--message" aria-hidden="true"></span>
+                    <span class="inbox-label torque-hl__label">@T("PrivateMessages.Inbox")</span>
+                    <span class="inbox-unread torque-count" data-count="@Model.UnreadPrivateMessages">@Model.UnreadPrivateMessages</span>
+                </a>
+            </li>
+        }
+        @if (Model.WishlistEnabled)
+        {
+            <li class="torque-hl torque-hl--wishlist">
+                <a href="@Url.RouteUrl(NopRouteNames.General.WISHLIST)" class="ico-wishlist torque-hl__btn">
+                    <span class="torque-icon torque-icon--heart" aria-hidden="true"></span>
+                    <span class="wishlist-label torque-hl__label">@T("Wishlist")</span>
+                    <span class="wishlist-qty torque-count" data-count="@Model.WishlistItems">@Model.WishlistItems</span>
+                </a>
+            </li>
+        }
+        @*Torque: garage. A vehicle plugin can render its own button here (class torque-garage--plugin hides the native one)*@
+        <li class="torque-hl torque-hl--garage" @(torqueShowGarage ? null : Html.Raw("data-empty=\"true\""))>
+            @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_header_garage", additionalData = Model })
+            @if (torqueShowGarage)
+            {
+                <a href="@Url.RouteUrl(NopRouteNames.Standard.PRODUCT_SEARCH_BY_FILTER_LEVEL_VALUES)" class="torque-hl__btn torque-garage torque-garage--native" data-torque-garage>
+                    <span class="torque-icon torque-icon--car" aria-hidden="true"></span>
+                    <span class="torque-garage__text">
+                        <span class="torque-hl__label">@torqueGarageLabel</span>
+                        <span class="torque-garage__vehicle"></span>
+                    </span>
+                </a>
+            }
+        </li>
+        @if (Model.ShoppingCartEnabled)
+        {
+            <li id="topcartlink" class="torque-hl torque-hl--cart">
+                <a href="@Url.RouteUrl(NopRouteNames.General.CART)" class="ico-cart torque-hl__btn">
+                    <span class="torque-icon torque-icon--cart" aria-hidden="true"></span>
+                    <span class="cart-label torque-hl__label">@torqueCartLabel</span>
+                    <span class="cart-qty torque-count" data-count="@Model.ShoppingCartItems">@Model.ShoppingCartItems</span>
+                </a>
+            </li>
+        }
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HeaderLinksAfter, additionalData = Model })
+    </ul>
+    @if (Model.AllowPrivateMessages && !string.IsNullOrEmpty(Model.AlertMessage))
+    {
+        //new private message notification
+        <script asp-location="Footer">
+            $(function() {
+                displayPopupNotification('@Html.Raw(JavaScriptEncoder.Default.Encode(Model.AlertMessage))', 'success', false);
+            });
+        </script>
+    }
+    @if (Model.ShoppingCartEnabled)
+    {
+        <script asp-location="Footer">
+            $(function() {
+                $('.header-upper').on({
+                    focus: function(){
+                        $('#flyout-cart').addClass('active');
+                    },
+                    focusout: function() {
+                        setTimeout(function() {
+                            if (!$('#topcartlink, #flyout-cart').find(':focus').length) {
+                                $('#flyout-cart').removeClass('active');
+                            }
+                        }, 0)
+                    },
+                    mouseenter: function() {
+                        $('#flyout-cart').addClass('active');
+                    },
+                    mouseleave: function() {
+                        $('#flyout-cart').removeClass('active');
+                    }
+                }, '#topcartlink, #flyout-cart');
+
+                var localized_data = {
+                    AjaxCartFailure: "@T("AjaxCart.Failure")"
+                };
+
+                AjaxCart.init(@Model.UsePopupNotifications.ToString().ToLowerInvariant(), '.header-links .cart-qty', '.header-links .wishlist-qty', '#flyout-cart', localized_data);
+            });
+        </script>
+    }
+</div>

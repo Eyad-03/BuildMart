@@ -1,0 +1,92 @@
+@model FilterLevelValueSearchModel
+@using Nop.Core
+@using Nop.Services.Localization
+@inject IWorkContext workContext
+@inject ILocalizationService localizationService
+
+@*Torque: nopCommerce 5.00's own Year / Make / Model search (Filter levels) as the "Search by vehicle" finder panel
+  of the home page finder row. Copy of the default view: the ids, data attributes, the selects' class
+  "filter-level-select" (public.filterlevelselect.js), the button id and both scripts are kept; only the wrapper
+  markup and the title changed. torque.js remembers the vehicle for the header Garage button.*@
+@{
+    var torqueTitle = await localizationService.GetResourceAsync("Themes.Torque.Finder.Vehicle", (await workContext.GetWorkingLanguageAsync()).Id, false, "Search by vehicle");
+}
+<form asp-route="@NopRouteNames.Standard.PRODUCT_SEARCH_BY_FILTER_LEVEL_VALUES" method="get" class="torque-finder torque-finder--vehicle" data-torque-vehicle-finder>
+    <div class="torque-finder__head">
+        <span class="torque-icon torque-icon--car torque-finder__icon" aria-hidden="true"></span>
+        <h2 class="torque-finder__title">@torqueTitle</h2>
+    </div>
+    <div class="torque-finder__fields">
+        @if (!Model.HideSearchFilterValue1)
+        {
+            <div class="inputs">
+                <label asp-for="fl1id">@T("Enums.Nop.Core.Domain.FilterLevels.FilterLevelEnum.FilterLevel1")</label>
+                <select asp-for="fl1id" asp-items="Model.AvailableFilterLevel1Values" class="filter-level-select"
+                        data-trigger="filter-level1-select"
+                        data-url="@(Url.RouteUrl(NopRouteNames.Ajax.GET_FILTER_LEVEL_VALUES))"
+                        data-filterlevel2="#@Html.IdFor(model => model.fl2id)"
+                        data-filterlevel3="#@Html.IdFor(model => model.fl3id)"
+                        data-loading="#filter-levels-loading-progress">
+                </select>
+            </div>
+        }
+        @if (!Model.HideSearchFilterValue2)
+        {
+            <div class="inputs">
+                <label asp-for="fl2id">@T("Enums.Nop.Core.Domain.FilterLevels.FilterLevelEnum.FilterLevel2")</label>
+                <select asp-for="fl2id" asp-items="Model.AvailableFilterLevel2Values" class="filter-level-select"
+                        data-trigger="filter-level2-select"
+                        data-url="@(Url.RouteUrl(NopRouteNames.Ajax.GET_FILTER_LEVEL_VALUES))"
+                        data-filterlevel1="#@Html.IdFor(model => model.fl1id)"
+                        data-filterlevel3="#@Html.IdFor(model => model.fl3id)"
+                        data-loading="#filter-levels-loading-progress">
+                </select>
+            </div>
+        }
+        @if (!Model.HideSearchFilterValue3)
+        {
+            <div class="inputs">
+                <label asp-for="fl3id">@T("Enums.Nop.Core.Domain.FilterLevels.FilterLevelEnum.FilterLevel3")</label>
+                <select asp-for="fl3id" asp-items="Model.AvailableFilterLevel3Values" class="filter-level-select"></select>
+            </div>
+        }
+    </div>
+    <div class="torque-finder__actions">
+        <button type="button" id="filter-level-values-search" class="button-1 search-button-flv" disabled>@T("Search")</button>
+        <span id="filter-levels-loading-progress" style="display: none;" class="please-wait">@T("Common.Wait")</span>
+    </div>
+</form>
+
+<script asp-location="Footer">
+    $(function() {
+        // Function to check if all visible filter levels have values selected
+        function checkFilterSelections() {
+            var searchButton = $('.search-button-flv');
+            var allSelected = true;
+
+            $('.filter-level-select:visible').each(function() {
+                if (!$(this).val() || $(this).val() === 0 || $(this).val() === "0") {
+                    allSelected = false;
+                    return false;
+                }
+            });
+            searchButton.prop('disabled', !allSelected);
+        }
+
+        // Check initial state
+        checkFilterSelections();
+
+        // Add change event listener to all filter selects
+        $('.filter-level-select').on('change', function() {
+            checkFilterSelections();
+        });
+
+    });
+
+    $("#filter-level-values-search").on("click", function () {
+        var form = $(this).closest('form');
+        var formData = new FormData(form[0]);
+
+        window.location.href = `@Url.RouteUrl(NopRouteNames.Standard.PRODUCT_SEARCH_BY_FILTER_LEVEL_VALUES)?${new URLSearchParams(formData).toString()}`;
+    });
+</script>

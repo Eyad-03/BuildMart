@@ -1,0 +1,30 @@
+@model IList<CategoryModel>
+
+@using Nop.Core
+@using Nop.Core.Domain.Catalog
+@inject IWorkContext workContext
+
+@*BuildMart: "Shop by category" photo cards (overrides the stock home page category grid)*@
+@if (Model.Count > 0)
+{
+    var ar = (await workContext.GetWorkingLanguageAsync()).Rtl;
+    var cta = ar ? "تسوّق الآن" : "Shop now";
+    var index = 0;
+    <section class="bm-cats">
+        @foreach (var item in Model)
+        {
+            index++;
+            var url = await NopUrl.RouteGenericUrlAsync<Category>(new { SeName = item.SeName });
+            <article class="item-box bm-cat">
+                <a href="@url" title="@item.PictureModel.Title" class="bm-cat__link">
+                    <img alt="@item.PictureModel.AlternateText" src="@item.PictureModel.ImageUrl" title="@item.PictureModel.Title" loading="lazy" />
+                    <span class="bm-cat__body">
+                        <span class="bm-cat__num">@index.ToString("00")</span>
+                        <strong class="bm-cat__title">@item.Name</strong>
+                        <span class="bm-cat__cta">@cta<i aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></i></span>
+                    </span>
+                </a>
+            </article>
+        }
+    </section>
+}

@@ -1,0 +1,50 @@
+@model ProductDetailsModel
+
+@using Nop.Core
+@using Nop.Core.Domain.Catalog
+@using Nop.Core.Domain.Vendors
+@using Nop.Services.Localization
+@inject IWorkContext workContext
+@inject ILocalizationService localizationService
+
+@*Torque: copy of the nopCommerce 5.00 default view, shown as the "part numbers" plate under the product title.
+  Changed: no colon after the labels and a data-torque-copy hook on the SKU / MPN / GTIN values (torque.js adds a copy
+  button). Kept: the ids sku-/mpn-/gtin-{id} and the display:none logic, which nop's attribute change script updates
+  for attribute combinations.*@
+@{
+    var torqueCopyLabel = await localizationService.GetResourceAsync("Themes.Torque.Copy", (await workContext.GetWorkingLanguageAsync()).Id, false, "Copy");
+}
+<div class="additional-details torque-partplate" data-torque-copy-label="@torqueCopyLabel">
+    @*SKU*@
+    @if ((!string.IsNullOrWhiteSpace(Model.Sku) || Model.ManageInventoryMethod == ManageInventoryMethod.ManageStockByAttributes) && Model.ShowSku)
+    {
+        <div class="sku" @(string.IsNullOrWhiteSpace(Model.Sku) ? Html.Raw("style=\"display:none\"") : null)>
+            <span class="label">@T("Products.Sku")</span>
+            <span class="value" id="sku-@Model.Id" data-torque-copy>@Model.Sku</span>
+        </div>
+    }
+    @*Manufacturer part number*@
+    @if ((!string.IsNullOrWhiteSpace(Model.ManufacturerPartNumber) || Model.ManageInventoryMethod == ManageInventoryMethod.ManageStockByAttributes) && Model.ShowManufacturerPartNumber)
+    {
+        <div class="manufacturer-part-number" @(string.IsNullOrWhiteSpace(Model.ManufacturerPartNumber) ? Html.Raw("style=\"display:none\"") : null)>
+            <span class="label">@T("Products.ManufacturerPartNumber")</span>
+            <span class="value" id="mpn-@Model.Id" data-torque-copy>@Model.ManufacturerPartNumber</span>
+        </div>
+    }
+    @*GTIN*@
+    @if ((!string.IsNullOrWhiteSpace(Model.Gtin) || Model.ManageInventoryMethod == ManageInventoryMethod.ManageStockByAttributes) && Model.ShowGtin)
+    {
+        <div class="gtin" @(string.IsNullOrWhiteSpace(Model.Gtin) ? Html.Raw("style=\"display:none\"") : null)>
+            <span class="label">@T("Products.GTIN")</span>
+            <span class="value" id="gtin-@Model.Id" data-torque-copy>@Model.Gtin</span>
+        </div>
+    }
+    @*Vendor*@
+    @if (Model.ShowVendor)
+    {
+        <div class="product-vendor">
+            <span class="label">@T("Products.Vendor")</span>
+            <span class="value"><a href="@(await NopUrl.RouteGenericUrlAsync<Vendor>(new { SeName = Model.VendorModel.SeName }))">@Model.VendorModel.Name</a></span>
+        </div>
+    }
+</div>

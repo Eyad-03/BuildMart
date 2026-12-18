@@ -1,0 +1,131 @@
+@model FooterModel
+
+@using Nop.Core
+@using Nop.Core.Domain.Tax
+@using Nop.Core.Domain.Topics
+@using Nop.Services.Configuration
+@using Nop.Services.Localization
+@using Nop.Services.Themes
+
+@inject IWorkContext workContext
+@inject ILocalizationService localizationService
+@inject IThemeContext themeContext
+@inject IStoreContext storeContext
+@inject ISettingService settingService
+
+@{
+    //Torque: theme texts are installed by the optional companion plugin; the English default is used without it (no log entry)
+    var torqueLanguageId = (await workContext.GetWorkingLanguageAsync()).Id;
+    var torquePaymentsLabel = await localizationService.GetResourceAsync("Themes.Torque.Footer.PaymentMethods", torqueLanguageId, false, "Payment methods we accept");
+    var torqueDesignedBy = await localizationService.GetResourceAsync("Themes.Torque.Footer.DesignedBy", torqueLanguageId, false, "Designed by");
+    var torqueHotline = await localizationService.GetResourceAsync("Themes.Torque.Footer.Hotline", torqueLanguageId, false, "Parts expert hotline");
+
+    //Torque: "Hide theme developer" of the companion plugin, read by its setting key (no plugin types in the theme); shown when the plugin is missing
+    var torqueStoreId = (await storeContext.GetCurrentStoreAsync()).Id;
+    var torqueHideThemeCredit = await settingService.GetSettingByKeyAsync("ThemeTorqueSettings.HideThemeCredit", false, torqueStoreId, true);
+
+    //Torque: the store's company phone number (Admin > Configuration > Stores)
+    var torquePhone = (await storeContext.GetCurrentStoreAsync()).CompanyPhoneNumber?.Trim();
+    var torquePhoneHref = string.IsNullOrEmpty(torquePhone) ? string.Empty : "tel:" + new string(torquePhone.Where(c => char.IsDigit(c) || c == '+').ToArray());
+
+    //Torque: neutral text marks in Content/images/payments; replace the SVG files with the marks your payment provider allows
+    var torqueThemeName = await themeContext.GetWorkingThemeNameAsync();
+    var torquePaymentsPath = Url.Content($"~/Themes/{torqueThemeName}/Content/images/payments/");
+    var torquePayments = new[]
+    {
+        ("visa", "Visa"), ("mastercard", "Mastercard"), ("amex", "American Express"), ("paypal", "PayPal"),
+        ("applepay", "Apple Pay"), ("googlepay", "Google Pay"), ("banktransfer", "Bank transfer")
+    };
+}
+<footer class="footer">
+    <div class="torque-hazard" aria-hidden="true"></div>
+    @*Torque: newsletter band (hidden by CSS when the newsletter is disabled)*@
+    <section class="torque-newsletter-band">
+        <div class="torque-container">
+            @await Component.InvokeAsync(typeof(NewsLetterBoxViewComponent))
+        </div>
+    </section>
+    <section class="footer-upper">
+        <div class="torque-footer-about">
+            <div class="torque-footer-about__name">@Model.StoreName</div>
+            @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_footer_about", additionalData = Model })
+            @if (!string.IsNullOrEmpty(torquePhone))
+            {
+                <a class="torque-footer-phone" href="@torquePhoneHref">
+                    <span class="torque-icon torque-icon--headset" aria-hidden="true"></span>
+                    <span class="torque-footer-phone__text"><small>@torqueHotline</small><strong>@torquePhone</strong></span>
+                </a>
+            }
+            <div class="footer-block follow-us">
+                <div class="social">
+                    <h2 class="title">
+                        @T("Footer.FollowUs")
+                    </h2>
+                    @await Component.InvokeAsync(typeof(SocialButtonsViewComponent))
+                </div>
+            </div>
+        </div>
+        @await Component.InvokeAsync(typeof(FooterMenuViewComponent))
+    </section>
+    <section class="torque-payments-row">
+        <div class="torque-container">
+            <span class="torque-payments__label" aria-hidden="true">@torquePaymentsLabel</span>
+            <ul class="torque-payments" aria-label="@torquePaymentsLabel">
+                @foreach (var (torquePaymentFile, torquePaymentName) in torquePayments)
+                {
+                    <li><img src="@(torquePaymentsPath + torquePaymentFile + ".svg")" alt="@torquePaymentName" height="34" loading="lazy" /></li>
+                }
+            </ul>
+        </div>
+    </section>
+    <div class="torque-footer-bottom">
+    <section class="footer-lower">
+        <div class="footer-info">
+            <span class="footer-disclaimer">@T("Content.CopyrightNotice", DateTime.Now.Year, Model.StoreName)</span>
+            @if (Model.DisplayTaxShippingInfoFooter)
+            {
+                var inclTax = await workContext.GetTaxDisplayTypeAsync() == TaxDisplayType.IncludingTax;
+                <span class="footer-tax-shipping">
+                    @T(inclTax ? "Footer.TaxShipping.InclTax" : "Footer.TaxShipping.ExclTax", await NopUrl.RouteTopicUrlAsync("shippinginfo"))
+                </span>
+            }
+        </div>
+        <div class="footer-credits">
+            @if (!Model.HidePoweredByNopCommerce)
+            {
+                <div class="footer-powered-by">
+                    @*Would you like to remove the "Powered by nopCommerce" link in the bottom of the footer?
+                        Please find more info at https://www.nopcommerce.com/nopcommerce-copyright-removal-key*@
+                    Powered by <a href="@(OfficialSite.Main)" target="_blank" @(Model.IsHomePage ? string.Empty : "rel=nofollow")>nopCommerce</a>
+                </div>
+            }
+            @*Torque: theme credit, nofollow on every page; the store owner can remove it on the plugin's configure page*@
+            @if (!torqueHideThemeCredit)
+            {
+                <div class="footer-designed-by">
+                    @torqueDesignedBy <a href="https://www.foxnetsoft.com/" target="_blank" rel="nofollow noopener">FoxNetSoft</a>
+                </div>
+            }
+        </div>
+        @await Component.InvokeAsync(typeof(StoreThemeSelectorViewComponent))
+    </section>
+    </div>
+    @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.Footer, additionalData = Model })
+</footer>
+
+<script asp-location="Footer">
+    $(function() {
+        $('.block .title').on('click', function () {
+            var e = window, a = 'inner';
+            if (!('innerWidth' in window)) {
+                a = 'client';
+                e = document.documentElement || document.body;
+            }
+            var result = { width: e[a + 'Width'], height: e[a + 'Height'] };
+            //Torque: side blocks collapse below 1024px (the breakpoint of the Torque two-column layout)
+            if (result.width < 1024) {
+                $(this).siblings('.listbox').slideToggle('slow');
+            }
+        });
+    });
+</script>

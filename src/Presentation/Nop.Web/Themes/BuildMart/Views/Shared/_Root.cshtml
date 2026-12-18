@@ -1,0 +1,64 @@
+﻿@using Nop.Core
+@using Nop.Services.Localization
+@using Nop.Services.Themes
+
+@inject IThemeContext themeContext
+@inject ILocalizationService localizationService
+@inject IWorkContext workContext
+
+@{
+    Layout = "_Root.Head";
+
+    //Torque: the theme script (vanilla JS, no dependencies) goes to the footer
+    var torqueThemeName = await themeContext.GetWorkingThemeNameAsync();
+    NopHtml.AppendScriptParts(ResourceLocation.Footer, $"~/Themes/{torqueThemeName}/Content/js/torque.js");
+
+    //Torque: theme texts are installed by the optional companion plugin; the English default is used without it (no log entry)
+    var torqueLanguageId = (await workContext.GetWorkingLanguageAsync()).Id;
+    var torqueBackToTop = await localizationService.GetResourceAsync("Themes.Torque.BackToTop", torqueLanguageId, false, "Back to top");
+}
+@await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.BodyStartHtmlTagAfter })
+@{ await Html.RenderPartialAsync("_Notifications"); }
+@{ await Html.RenderPartialAsync("_JavaScriptDisabledWarning"); }
+<div class="master-wrapper-page">
+    @await Component.InvokeAsync(typeof(AdminHeaderLinksViewComponent))
+    <div class="torque-header-wrap">
+        @{ await Html.RenderPartialAsync("_Header"); }
+        @*Torque: the navigation bar on desktop is the off-canvas drawer on mobile (one menu in the page)*@
+        <div class="torque-drawer" id="torque-drawer" aria-label="@T("Menu")">
+            <div class="torque-drawer__head">
+                <span class="torque-drawer__title">@T("Menu")</span>
+                <button type="button" class="torque-drawer__close">
+                    <span class="torque-icon torque-icon--close" aria-hidden="true"></span>
+                    <span class="torque-sr">@T("Common.Close")</span>
+                </button>
+            </div>
+            <div class="header-menu">
+                <div class="torque-container">
+                    @await Component.InvokeAsync(typeof(MainMenuViewComponent))
+                </div>
+            </div>
+            <div class="torque-drawer__extra"></div>
+        </div>
+        <div class="torque-drawer-backdrop" hidden></div>
+    </div>
+    <main class="master-wrapper-content" id="main">
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.ContentBefore })
+
+        @if (IsSectionDefined("Breadcrumb"))
+        {
+            @RenderSection("Breadcrumb")
+        }
+        <div class="master-column-wrapper">
+            @RenderBody()
+        </div>
+        @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.ContentAfter })
+    </main>
+    @await Component.InvokeAsync(typeof(FooterViewComponent))
+</div>
+<button type="button" class="torque-totop" hidden>
+    <span class="torque-icon torque-icon--arrow-up" aria-hidden="true"></span>
+    <span class="torque-sr">@torqueBackToTop</span>
+</button>
+@await Component.InvokeAsync(typeof(EuCookieLawViewComponent))
+@await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.BodyEndHtmlTagBefore })

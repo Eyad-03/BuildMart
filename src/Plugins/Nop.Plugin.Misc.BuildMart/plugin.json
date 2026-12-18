@@ -1,0 +1,11 @@
+{
+  "Group": "Misc",
+  "FriendlyName": "BuildMart store & AI shopping assistant",
+  "SystemName": "Misc.BuildMart",
+  "Version": "1.00",
+  "SupportedVersions": [ "5.00" ],
+  "Author": "BuildMart",
+  "DisplayOrder": 1,
+  "FileName": "Nop.Plugin.Misc.BuildMart.dll",
+  "Description": "Sets up the BuildMart construction-supplies store (categories, products, vouchers, pages) and adds an AI shopping assistant powered by a local Ollama model."
+}

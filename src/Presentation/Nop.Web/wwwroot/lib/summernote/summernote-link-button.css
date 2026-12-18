@@ -1,0 +1,31 @@
+/* Summernote Link Dialog Browse Button Styles */
+
+.note-link-browse-btn {
+  margin-left: 5px;
+  margin-bottom: 5px;
+  line-height: 1;
+}
+
+.note-link-browse-btn i {
+    margin-left: 5px;
+}
+
+/* Ensure elFinder and its dialogs are above Insert Link modal */
+.elfinder {
+  z-index: 2000 !important;
+}
+
+.ui-widget-overlay,
+.elfinder-overlay {
+  z-index: 2001 !important;
+}
+
+.elfinder-dialog {
+  z-index: 2002 !important;
+}
+
+/* Adjust modal layout for the button */
+.note-modal .form-group input {
+  display: inline-block;
+  width: calc(100% - 60px);
+}

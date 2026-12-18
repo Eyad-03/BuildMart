@@ -1,0 +1,15 @@
+@model ProductDetailsModel
+@*Torque: copy of the nopCommerce 5.00 default view; only the class "stock--out" was added, so an out-of-stock product is not shown in the "in stock" green*@
+@if (!string.IsNullOrWhiteSpace(Model.StockAvailability) || Model.DisplayBackInStockSubscription)
+{
+    <div class="availability">
+        @if (!string.IsNullOrWhiteSpace(Model.StockAvailability))
+        {
+            <div class="stock@(Model.InStock ? "" : " stock--out")">
+                <span class="label">@T("Products.Availability"):</span>
+                <span class="value" id="stock-availability-value-@Model.Id">@Model.StockAvailability</span>
+            </div>
+        }
+        @await Html.PartialAsync("_BackInStockSubscription", Model)
+    </div>
+}

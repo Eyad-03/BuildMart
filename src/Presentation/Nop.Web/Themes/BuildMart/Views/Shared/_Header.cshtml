@@ -1,0 +1,81 @@
+﻿@using Nop.Core
+@using Nop.Services.Localization
+
+@inject IStoreContext storeContext
+@inject IWorkContext workContext
+@inject ILocalizationService localizationService
+
+@{
+    //Torque: the expert phone is the store's own "Company phone number" (Admin > Configuration > Stores)
+    var torqueStore = await storeContext.GetCurrentStoreAsync();
+    var torquePhone = torqueStore.CompanyPhoneNumber?.Trim();
+    var torquePhoneHref = string.IsNullOrEmpty(torquePhone) ? string.Empty : "tel:" + new string(torquePhone.Where(c => char.IsDigit(c) || c == '+').ToArray());
+
+    //Torque: theme texts are installed by the optional companion plugin; the English default is used without it (no log entry)
+    var torqueLanguageId = (await workContext.GetWorkingLanguageAsync()).Id;
+    var torqueExpertLabel = await localizationService.GetResourceAsync("Themes.Torque.Header.Expert", torqueLanguageId, false, "Questions? Ask a parts expert");
+    var torqueExpertLink = await localizationService.GetResourceAsync("Themes.Torque.Header.ExpertLink", torqueLanguageId, false, "Contact us");
+}
+<header class="header">
+    <a class="skip" href="#main">@T("Header.SkipNavigation.Text")</a>
+    @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HeaderBefore })
+    @*Torque row 1: dark topbar*@
+    <div class="torque-topbar">
+        <div class="torque-container torque-topbar__inner">
+            <div class="torque-topbar__links">
+                <a href="@Url.RouteUrl(NopRouteNames.General.CONTACT_US)"><span class="torque-icon torque-icon--message" aria-hidden="true"></span>@T("ContactUs")</a>
+                @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = "torque_header_topbar" })
+            </div>
+            <div class="header-selectors-wrapper">
+                @await Component.InvokeAsync(typeof(TaxTypeSelectorViewComponent))
+                @await Component.InvokeAsync(typeof(CurrencySelectorViewComponent))
+                @await Component.InvokeAsync(typeof(LanguageSelectorViewComponent))
+                @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HeaderSelectors })
+            </div>
+        </div>
+    </div>
+    @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HeaderMiddle })
+    @*Torque row 2: logo, part-number search, expert phone, account / wishlist / garage / cart. It keeps the class
+      header-upper: the flyout cart script of HeaderLinks binds to '.header-upper' for #topcartlink and #flyout-cart*@
+    <div class="header-upper header-lower torque-mainbar">
+        <div class="torque-container torque-mainbar__inner">
+            <button type="button" class="torque-menu-button" aria-controls="torque-drawer" aria-expanded="false">
+                <span class="torque-icon torque-icon--menu" aria-hidden="true"></span>
+                <span class="torque-sr">@T("Menu")</span>
+            </button>
+            <div class="header-logo">
+                @await Component.InvokeAsync(typeof(LogoViewComponent))
+            </div>
+            <div role="search" class="search-box store-search-box">
+                @await Component.InvokeAsync(typeof(SearchBoxViewComponent))
+            </div>
+            <div class="torque-expert">
+                @if (!string.IsNullOrEmpty(torquePhone))
+                {
+                    <a class="torque-expert__link" href="@torquePhoneHref" aria-label="@torqueExpertLabel @torquePhone">
+                        <span class="torque-expert__icon"><span class="torque-icon torque-icon--phone" aria-hidden="true"></span></span>
+                        <span class="torque-expert__text">
+                            <span class="torque-expert__label">@torqueExpertLabel</span>
+                            <span class="torque-expert__phone">@torquePhone</span>
+                        </span>
+                    </a>
+                }
+                else
+                {
+                    <a class="torque-expert__link" href="@Url.RouteUrl(NopRouteNames.General.CONTACT_US)" aria-label="@torqueExpertLabel">
+                        <span class="torque-expert__icon"><span class="torque-icon torque-icon--headset" aria-hidden="true"></span></span>
+                        <span class="torque-expert__text">
+                            <span class="torque-expert__label">@torqueExpertLabel</span>
+                            <span class="torque-expert__phone">@torqueExpertLink</span>
+                        </span>
+                    </a>
+                }
+            </div>
+            <div class="header-links-wrapper">
+                @await Component.InvokeAsync(typeof(HeaderLinksViewComponent))
+                @await Component.InvokeAsync(typeof(FlyoutShoppingCartViewComponent))
+            </div>
+        </div>
+    </div>
+    @await Component.InvokeAsync(typeof(WidgetViewComponent), new { widgetZone = PublicWidgetZones.HeaderAfter })
+</header>
