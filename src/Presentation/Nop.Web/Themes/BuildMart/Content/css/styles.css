@@ -3881,3 +3881,74 @@ html.torque-preset-asphalt .torque-finder__icon { color: var(--torque-text); }
   .compare-products-table td { padding: 12px; }
   .compare-products-table .picture { width: 120px; }
 }
+
+/* wishlist: custom wishlists, "email a friend" and "update" are not offered.
+   The update button stays in the DOM (hidden) because the row's trash icon submits the form through it. */
+.wishlist-page .button-row,
+.wishlist-content .buttons .email-a-friend-wishlist-button,
+.wishlist-content .buttons .update-wishlist-button { display: none; }
+
+/* ==========================================================================
+   BuildMart account pages v2: login, register, customer info, contact us, password pages
+   ========================================================================== */
+/* page title accent */
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .password-recovery-page, .account-page) > .page-title h1::before { border-radius: 4px; background: linear-gradient(180deg, var(--torque-primary), var(--torque-accent)); }
+
+/* form cards */
+:is(.registration-page, .customer-info-page, .contact-page, .password-recovery-page, .account-page) .fieldset { max-width: 920px; margin-bottom: 26px; border-radius: 22px; background: var(--torque-surface); box-shadow: 0 22px 44px -32px rgba(15, 18, 22, .55), 0 0 0 1px var(--torque-border); overflow: hidden; }
+:is(.registration-page, .customer-info-page, .contact-page, .password-recovery-page, .account-page) .fieldset > .title { position: relative; margin: 0; padding: 16px 26px 16px 44px; border-radius: 0; background: linear-gradient(180deg, #23272c, #15171b); font-size: 17px; letter-spacing: .07em; }
+[dir="rtl"] :is(.registration-page, .customer-info-page, .contact-page, .password-recovery-page, .account-page) .fieldset > .title { padding: 16px 44px 16px 26px; }
+:is(.registration-page, .customer-info-page, .contact-page, .password-recovery-page, .account-page) .fieldset > .title::before { content: ""; position: absolute; inset-inline-start: 22px; top: 50%; width: 8px; height: 22px; margin-top: -11px; border-radius: 3px; background: linear-gradient(180deg, var(--torque-accent), var(--torque-primary)); transform: skewX(-12deg); }
+:is(.registration-page, .customer-info-page, .contact-page, .password-recovery-page, .account-page) .fieldset > .form-fields { padding: 26px; border: 0; border-radius: 0; background: transparent; }
+.contact-page .fieldset::before { content: ""; position: absolute; inset-inline: 0; top: 0; height: 5px; background: linear-gradient(90deg, var(--torque-primary), var(--torque-accent)); }
+
+/* fields (same look as the checkout) */
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .password-recovery-page, .account-page) :is(input[type="text"], input[type="email"], input[type="tel"], input[type="password"], input[type="number"], input[type="url"], select, textarea) { min-height: 52px; padding-inline: 18px; border: 2px solid #e4e7ec; border-radius: 14px; background-color: #f6f7f9; transition: border-color .15s, box-shadow .15s, background-color .15s; }
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .password-recovery-page, .account-page) textarea { padding-block: 14px; min-height: 160px; }
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .password-recovery-page, .account-page) :is(input, select, textarea):focus { border-color: var(--torque-primary); background-color: #fff; box-shadow: 0 0 0 5px var(--torque-primary-soft); outline: none; }
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .password-recovery-page, .account-page) .inputs > label { margin-bottom: 2px; font-size: 13px; letter-spacing: .06em; }
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .password-recovery-page, .account-page) .required { color: var(--torque-primary); font-weight: 700; }
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .account-page) input[type="checkbox"], :is(.registration-page, .customer-info-page) input[type="radio"] { width: 20px; height: 20px; accent-color: var(--torque-primary); cursor: pointer; }
+.gender span { padding: 8px 18px; border-radius: 999px; background: #f6f7f9; box-shadow: inset 0 0 0 2px #e4e7ec; transition: box-shadow .15s, background-color .15s; }
+.gender span:has(input:checked) { background: var(--torque-primary-soft); box-shadow: inset 0 0 0 2px var(--torque-primary); }
+.password-eye, .password-eye-open { transition: background-color .15s; }
+.password-eye:hover, .password-eye-open:hover { background: var(--torque-primary); }
+
+/* buttons */
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .password-recovery-page, .account-page) .buttons .button-1 { min-height: 54px; padding-inline: 34px; border: 0; border-radius: 999px; clip-path: none; background: linear-gradient(135deg, var(--torque-primary), #f0650f); box-shadow: 0 16px 26px -14px rgba(217, 72, 15, .9); letter-spacing: .08em; transition: transform .2s, box-shadow .2s, filter .2s; }
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .password-recovery-page, .account-page) .buttons .button-1:hover { transform: translateY(-2px); filter: brightness(1.06); box-shadow: 0 20px 30px -14px rgba(217, 72, 15, .95); }
+:is(.registration-page, .customer-info-page, .contact-page, .account-page) .buttons .button-2 { min-height: 50px; padding-inline: 28px; border: 2px solid #1b1e22; border-radius: 999px; clip-path: none; background: var(--torque-surface); color: #1b1e22; }
+:is(.registration-page, .customer-info-page, .contact-page, .account-page) .buttons .button-2:hover { background: #1b1e22; color: #fff; }
+
+/* login: dark "new customer" panel beside the sign-in card */
+.login-page .customer-blocks { gap: 26px; }
+.login-page .new-wrapper, .login-page .returning-wrapper { position: relative; padding: 36px 34px 34px; border: 0; border-radius: 26px; overflow: hidden; }
+.login-page .returning-wrapper { background: var(--torque-surface); box-shadow: 0 30px 56px -36px rgba(15, 18, 22, .6), 0 0 0 1px var(--torque-border); }
+.login-page .returning-wrapper::before { content: ""; position: absolute; inset-inline: 0; top: 0; height: 5px; background: linear-gradient(90deg, var(--torque-primary), var(--torque-accent)); }
+.login-page .new-wrapper { background: radial-gradient(110% 120% at 100% 0%, rgba(217, 72, 15, .45), transparent 55%), linear-gradient(145deg, #262a30, #121417); color: #fff; box-shadow: 0 30px 56px -36px rgba(15, 18, 22, .8); }
+[dir="rtl"] .login-page .new-wrapper { background: radial-gradient(110% 120% at 0% 0%, rgba(217, 72, 15, .45), transparent 55%), linear-gradient(215deg, #262a30, #121417); }
+.login-page .new-wrapper::after { content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 46%; background: #fff; opacity: .05; -webkit-mask: url(../images/tread.svg) 0 0 / 64px 32px repeat; mask: url(../images/tread.svg) 0 0 / 64px 32px repeat; pointer-events: none; }
+.login-page .new-wrapper > * { position: relative; z-index: 1; }
+.login-page .new-wrapper .title { color: #fff; font-size: 26px; }
+.login-page .new-wrapper .title::after { content: ""; display: block; width: 54px; height: 4px; margin-top: 12px; border-radius: 3px; background: linear-gradient(90deg, var(--torque-primary), var(--torque-accent)); }
+.login-page .new-wrapper .text { color: rgba(255, 255, 255, .78); font-size: 16px; line-height: 1.65; }
+.login-page .new-wrapper .register-button { border: 0; background: var(--torque-accent); color: #1b1e22; box-shadow: 0 16px 26px -14px rgba(255, 194, 26, .7); }
+.login-page .new-wrapper .register-button:hover { background: #ffd24d; filter: none; }
+.login-page .returning-wrapper .title { font-size: 26px; }
+.login-page .returning-wrapper .title::after { content: ""; display: block; width: 54px; height: 4px; margin-top: 12px; border-radius: 3px; background: linear-gradient(90deg, var(--torque-primary), var(--torque-accent)); }
+.login-page .returning-wrapper .forgot-password a { color: var(--torque-primary); }
+.login-page .page-body > .topic-block, .login-page .customer-blocks ~ .topic-block { margin-top: 26px; padding: 18px 22px; border-radius: 18px; background: var(--torque-surface); box-shadow: 0 0 0 1px var(--torque-border); border-inline-start: 4px solid var(--torque-accent); }
+
+/* contact page: the topic title repeats the page title */
+.contact-page .topic-block-title { display: none; }
+.contact-page .topic-block { max-width: 920px; margin-bottom: 22px; padding: 18px 22px; border-radius: 18px; background: var(--torque-surface); box-shadow: 0 0 0 1px var(--torque-border); border-inline-start: 4px solid var(--torque-accent); }
+.contact-page .topic-block-body { color: var(--torque-text-muted); font-size: 16px; line-height: 1.65; }
+.contact-page .topic-block-body strong { color: var(--torque-primary); }
+
+@media (max-width: 639px) {
+  .login-page .new-wrapper, .login-page .returning-wrapper { padding: 28px 22px; border-radius: 22px; }
+  :is(.registration-page, .customer-info-page, .contact-page, .password-recovery-page, .account-page) .fieldset > .form-fields { padding: 20px 18px; }
+  :is(.registration-page, .customer-info-page, .contact-page, .password-recovery-page, .account-page) .fieldset { border-radius: 18px; }
+}
+:is(.login-page, .registration-page, .contact-page, .customer-info-page, .account-page) .inputs.reversed > label { font-size: 15px; letter-spacing: 0; text-transform: none; }
+.login-page .new-wrapper::after { opacity: .035; }
