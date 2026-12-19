@@ -486,6 +486,9 @@ public class PayPalCommerceServiceManager
             //PayPal doesn't currently support WebP images
             var ext = await _pictureService.GetFileExtensionFromMimeTypeAsync(picture?.MimeType);
             var (imageUrl, _) = ext != "webp" ? await _pictureService.GetPictureUrlAsync(picture) : default;
+            //PayPal rejects image URLs that are not publicly reachable (e.g. https://localhost during development)
+            if (Uri.TryCreate(imageUrl, UriKind.Absolute, out var imageUri) && (imageUri.IsLoopback || imageUri.Host.EndsWith(".localhost", StringComparison.OrdinalIgnoreCase)))
+                imageUrl = null;
 
             var (itemSubTotal, itemDiscount, _, _) = await _shoppingCartService.GetSubTotalAsync(item, true);
             var unitPrice = itemSubTotal / item.Quantity;
