@@ -3793,3 +3793,91 @@ html.torque-preset-asphalt .torque-finder__icon { color: var(--torque-text); }
   .category-page .product-selectors { border-radius: 24px; }
   .category-page .product-item { border-radius: 18px; }
 }
+
+/* ==========================================================================
+   BuildMart wishlist page v2: list tabs, table actions, share card, empty state
+   ========================================================================== */
+.wishlist-page .page-title h1::before { border-radius: 4px; background: linear-gradient(180deg, var(--torque-primary), var(--torque-accent)); }
+.wishlist-page .button-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; text-align: start !important; }
+.wishlist-page .custom-wishlist-button { min-height: 46px; padding-inline: 22px; border: 2px solid #e4e7ec; border-radius: 999px; background: var(--torque-surface); color: var(--torque-text); clip-path: none; box-shadow: 0 10px 20px -16px rgba(15, 18, 22, .5); transition: border-color .2s, color .2s, transform .2s, box-shadow .2s; }
+.wishlist-page .custom-wishlist-button:hover { border-color: var(--torque-primary); color: var(--torque-primary); transform: translateY(-2px); }
+.wishlist-page .custom-wishlist-button.add-new { border-style: dashed; border-color: var(--torque-primary); color: var(--torque-primary); }
+.wishlist-page .custom-wishlist-button.add-new:hover { background: var(--torque-primary); color: #fff; }
+
+/* table */
+.wishlist-page table.cart tbody tr:hover { background: #fbf8f4; }
+.wishlist-page table.cart input[type="checkbox"] { width: 20px; height: 20px; border-radius: 6px; accent-color: var(--torque-primary); cursor: pointer; }
+.wishlist-page .product-subtotal { color: var(--torque-primary); font-size: 17px; }
+.wishlist-page table.cart .product-picture a:hover { transform: scale(1.04); }
+.wishlist-page .wishlist-content .table-wrapper { margin-bottom: 22px; }
+
+/* action buttons under the table */
+.wishlist-content .buttons { gap: 12px; }
+.wishlist-content .buttons .button-2 { min-height: 48px; padding-inline: 26px; border: 2px solid #1b1e22; border-radius: 999px; background: var(--torque-surface); color: #1b1e22; clip-path: none; transition: background-color .2s, color .2s, transform .2s, box-shadow .2s; }
+.wishlist-content .buttons .button-2:hover { background: #1b1e22; color: #fff; transform: translateY(-2px); box-shadow: 0 14px 22px -14px rgba(15, 18, 22, .7); }
+.wishlist-content .buttons .wishlist-add-to-cart-button { border: 0; background: linear-gradient(135deg, var(--torque-primary), #f0650f); color: #fff; box-shadow: 0 16px 26px -14px rgba(217, 72, 15, .9); }
+.wishlist-content .buttons .wishlist-add-to-cart-button:hover { background: linear-gradient(135deg, var(--torque-primary), #f0650f); filter: brightness(1.07); box-shadow: 0 20px 30px -14px rgba(217, 72, 15, .95); }
+.wishlist-content .buttons .delete-wishlist-button { border-color: var(--torque-danger); color: var(--torque-danger); }
+.wishlist-content .buttons .delete-wishlist-button:hover { background: var(--torque-danger); color: #fff; }
+
+/* share link card */
+.wishlist-page .share-info { position: relative; margin-top: 26px; padding: 18px 22px 18px 24px; border-radius: 18px; background: var(--torque-surface); box-shadow: 0 14px 30px -24px rgba(15, 18, 22, .5), 0 0 0 1px var(--torque-border); overflow: hidden; }
+.wishlist-page .share-info::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; width: 5px; background: linear-gradient(180deg, var(--torque-primary), var(--torque-accent)); }
+.wishlist-page .share-info .share-label { margin-bottom: 6px; font-family: var(--torque-font-heading); font-stretch: var(--torque-heading-stretch); font-size: 14px; letter-spacing: .07em; text-transform: uppercase; }
+.wishlist-page .share-info .share-link { display: inline-block; padding: 8px 14px; border-radius: 10px; background: #f6f7f9; color: var(--torque-primary); font-family: var(--torque-font-mono); font-size: 13.5px; }
+.wishlist-page .share-info .share-link:hover { background: var(--torque-primary-soft); text-decoration: none; }
+
+/* empty state */
+.wishlist-page .no-data { position: relative; padding: 64px 24px 48px; border: 0; border-radius: 24px; background: radial-gradient(circle at 50% 0%, rgba(217, 72, 15, .08), transparent 60%), var(--torque-surface); box-shadow: 0 20px 40px -30px rgba(15, 18, 22, .5), 0 0 0 1px var(--torque-border); font-size: 17px; font-weight: 600; }
+.wishlist-page .no-data::before { content: ""; display: block; width: 76px; height: 76px; margin: 0 auto 18px; border-radius: 50%; background: linear-gradient(135deg, var(--torque-primary), #f08a24); -webkit-mask: none; box-shadow: 0 18px 28px -14px rgba(217, 72, 15, .8); }
+.wishlist-page .no-data::after { content: ""; position: absolute; top: 64px; left: 50%; width: 36px; height: 36px; margin: 20px 0 0 -18px; background: #fff; -webkit-mask: var(--torque-i-heart) center / contain no-repeat; mask: var(--torque-i-heart) center / contain no-repeat; }
+@media (max-width: 767px) {
+  .wishlist-content .buttons .button-2 { flex: 1 1 100%; }
+  .wishlist-page .share-info .share-link { display: block; word-break: break-all; }
+}
+
+/* ==========================================================================
+   BuildMart compare page v2: clear button, AI recommendation card, comparison table
+   ========================================================================== */
+.compare-products-page .page-title h1::before { border-radius: 4px; background: linear-gradient(180deg, var(--torque-primary), var(--torque-accent)); }
+.compare-products-page .clear-list { align-items: center; gap: 8px; min-height: 42px; padding: 0 20px; border: 2px solid var(--torque-danger); border-radius: 999px; background: var(--torque-surface); color: var(--torque-danger); font-size: 14px; letter-spacing: .03em; transition: background-color .2s, color .2s, transform .2s; }
+.compare-products-page .clear-list::before { content: "\2715"; font-size: 12px; font-weight: 700; }
+.compare-products-page .clear-list:hover { background: var(--torque-danger); color: #fff; text-decoration: none; transform: translateY(-1px); }
+
+/* AI recommendation (the inline <style> in the view uses single-class selectors, so these win) */
+.compare-products-page .bm-compare-ai { position: relative; margin: 0 0 24px; padding: 22px 26px 20px; border: 0; border-radius: 22px; background: radial-gradient(120% 140% at 100% 0%, rgba(255, 194, 26, .16), transparent 55%), var(--torque-surface); box-shadow: 0 24px 48px -32px rgba(15, 18, 22, .55), 0 0 0 1px var(--torque-border); overflow: hidden; }
+.compare-products-page .bm-compare-ai::before { content: ""; position: absolute; inset-inline: 0; top: 0; height: 5px; background: linear-gradient(90deg, var(--torque-primary), var(--torque-accent)); }
+.compare-products-page .bm-compare-ai h3 { position: relative; margin: 0 0 12px; padding-inline-start: 58px; min-height: 44px; display: flex; flex-direction: column; justify-content: center; font-family: var(--torque-font-heading); font-stretch: var(--torque-heading-stretch); font-size: 19px; letter-spacing: .06em; }
+.compare-products-page .bm-compare-ai h3::before { content: "\2726"; position: absolute; inset-inline-start: 0; top: 50%; width: 44px; height: 44px; margin-top: -22px; display: grid; place-items: center; border-radius: 14px; background: linear-gradient(135deg, var(--torque-primary), #f08a24); color: #fff; font-size: 22px; box-shadow: 0 12px 20px -10px rgba(217, 72, 15, .85); }
+.compare-products-page .bm-compare-ai h3 small { font-family: var(--torque-font); font-size: 12.5px; }
+.compare-products-page .bm-compare-ai__body { padding: 14px 18px; border-radius: 14px; background: #f7f8fa; font-size: 15px; }
+.compare-products-page .bm-compare-ai__body .best { padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px dashed #dfe3e8; color: var(--torque-primary); }
+.compare-products-page .bm-compare-ai__body .best strong { color: var(--torque-text); }
+.compare-products-page .bm-compare-ai__body li::marker { color: var(--torque-primary); }
+.compare-products-page .bm-compare-ai__dots i { background: var(--torque-primary); }
+
+/* comparison table */
+.compare-products-page .table-wrapper { border: 0; border-radius: 22px; background: var(--torque-surface); box-shadow: 0 20px 44px -30px rgba(15, 18, 22, .55), 0 0 0 1px var(--torque-border); overflow-x: auto; }
+.compare-products-table td { padding: 14px 18px; border-bottom: 1px solid #eef0f3; }
+.compare-products-table td:first-child { background: #f7f8fa; color: var(--torque-text-muted); font-family: var(--torque-font-heading); font-stretch: var(--torque-heading-stretch); font-size: 13.5px; letter-spacing: .07em; text-transform: uppercase; }
+.compare-products-table td:not(:first-child) { border-inline-start: 1px solid #eef0f3; }
+.compare-products-table tr:last-child td { border-bottom: 0; }
+.compare-products-table tr.specification:hover td:not(:first-child), .compare-products-table tr.short-description:hover td:not(:first-child) { background: #fbf8f4; }
+.compare-products-table tr.remove-product td { padding-bottom: 0; border-bottom: 0; }
+.compare-products-table tr.remove-product td:first-child, .compare-products-table tr.product-picture td:first-child { background: transparent; }
+.compare-products-table .remove-button { min-height: 34px; padding: 4px 16px; border: 1.5px solid #e4b4b1; border-radius: 999px; background: var(--torque-surface); color: var(--torque-danger); clip-path: none; font-size: 12.5px; transition: background-color .2s, color .2s, border-color .2s; }
+.compare-products-table .remove-button:hover { border-color: var(--torque-danger); background: var(--torque-danger); color: #fff; }
+.compare-products-table .picture { width: 170px; max-width: 100%; border-radius: 20px; background: radial-gradient(circle at 50% 35%, #fff 30%, #eceff3 100%); box-shadow: inset 0 0 0 1px rgba(15, 18, 22, .06); transition: transform .25s; }
+.compare-products-table .picture:hover { transform: translateY(-3px) scale(1.02); }
+.compare-products-table .product-name td:not(:first-child) a { font-size: 16.5px; line-height: 1.35; }
+.compare-products-table .product-name td a:hover { color: var(--torque-primary); text-decoration: none; }
+.compare-products-table .product-price td:not(:first-child) { color: var(--torque-primary); font-family: var(--torque-font-heading); font-stretch: var(--torque-heading-stretch); font-size: 22px; }
+.compare-products-table .specification-group td { background: linear-gradient(90deg, rgba(217, 72, 15, .1), rgba(217, 72, 15, .02)); color: var(--torque-primary); }
+[dir="rtl"] .compare-products-table .specification-group td { background: linear-gradient(270deg, rgba(217, 72, 15, .1), rgba(217, 72, 15, .02)); }
+.compare-products-page .no-data { padding: 56px 24px; border: 0; border-radius: 24px; background: var(--torque-surface); box-shadow: 0 20px 40px -30px rgba(15, 18, 22, .5), 0 0 0 1px var(--torque-border); font-size: 17px; font-weight: 600; }
+@media (max-width: 639px) {
+  .compare-products-page .bm-compare-ai { padding: 18px 16px; border-radius: 18px; }
+  .compare-products-page .bm-compare-ai h3 { padding-inline-start: 54px; font-size: 17px; }
+  .compare-products-table td { padding: 12px; }
+  .compare-products-table .picture { width: 120px; }
+}
